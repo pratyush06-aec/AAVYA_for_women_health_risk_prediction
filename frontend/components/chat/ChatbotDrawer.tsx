@@ -166,10 +166,10 @@ export function ChatbotDrawer() {
           className="clay-card w-[92vw] sm:w-[420px] h-[580px] max-h-[85vh] flex flex-col shadow-2xl rounded-2xl border border-[var(--border)] overflow-hidden animate-scaleIn bg-[var(--card)]"
         >
           {/* Header */}
-          <div className="p-3 px-4 bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center border-b border-rose-900/10">
+          <div className="p-3 px-4 flex items-center border-b border-[var(--border)]">
             <button
               onClick={() => setIsOpen(false)}
-              className="size-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition-all duration-200 cursor-pointer active:scale-95"
+              className="size-8 rounded-full bg-[var(--primary)] text-white hover:opacity-90 flex items-center justify-center shadow-xs transition-all duration-200 cursor-pointer active:scale-95"
               aria-label="Close AAVYA AI assistant"
             >
               <Sparkles className="size-4 text-white" />
