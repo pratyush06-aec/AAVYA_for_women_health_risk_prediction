@@ -2,7 +2,7 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
-import { X, Send, Sparkles, Bot, User, ChevronRight, Activity } from "lucide-react";
+import { Send, Sparkles, Bot, User, ChevronRight, Activity } from "lucide-react";
 
 interface Message {
   id: string;
@@ -166,22 +166,13 @@ export function ChatbotDrawer() {
           className="clay-card w-[92vw] sm:w-[420px] h-[580px] max-h-[85vh] flex flex-col shadow-2xl rounded-2xl border border-[var(--border)] overflow-hidden animate-scaleIn bg-[var(--card)]"
         >
           {/* Header */}
-          <div className="p-4 bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-between border-b border-rose-900/10">
-            <div className="flex items-center gap-2.5">
-              <div className="size-8 rounded-full bg-white/20 flex items-center justify-center">
-                <Sparkles className="size-4 text-white" />
-              </div>
-              <div>
-                <h3 className="font-display font-bold text-sm leading-tight">
-                  Your AI assistant by AAVYA
-                </h3>
-              </div>
-            </div>
+          <div className="p-3 px-4 bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center border-b border-rose-900/10">
             <button
               onClick={() => setIsOpen(false)}
-              className="p-1 rounded-full hover:bg-white/10 text-white transition-colors"
+              className="size-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition-all duration-200 cursor-pointer active:scale-95"
+              aria-label="Close AAVYA AI assistant"
             >
-              <X className="size-5" />
+              <Sparkles className="size-4 text-white" />
             </button>
           </div>
 
