@@ -946,3 +946,51 @@ textarea:focus {
   border: 1px solid rgba(244, 215, 225, 0.16) !important;
   box-shadow: inset 3px 3px 7px rgba(5, 2, 8, 0.60) !important;
 }
+
+/* ==========================================
+   HERO TYPOGRAPHY CHARACTER-BY-CHARACTER REVEAL
+   ========================================== */
+
+@keyframes charFadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-char-reveal {
+  display: inline-block;
+  opacity: 0;
+  animation: charFadeSlide 0.18s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+  will-change: opacity, transform;
+}
+
+@keyframes heroCtaFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-cta-reveal {
+  opacity: 0;
+  animation: heroCtaFadeIn 0.5s cubic-bezier(0.23, 1, 0.32, 1) 2.2s forwards;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-char-reveal,
+  .hero-cta-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
