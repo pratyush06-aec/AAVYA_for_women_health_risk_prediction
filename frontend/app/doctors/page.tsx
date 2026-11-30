@@ -448,7 +448,7 @@ export default function DoctorsDirectoryPage() {
                   className={`px-3 py-1.5 text-xs font-medium rounded-full transition-all active:scale-95 ${
                     selectedCity === city
                       ? "bg-[var(--primary)] text-[var(--primary-foreground)] shadow-sm"
-                      : "bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:bg-stone-100"
+                      : "bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
                   }`}
                 >
                   {city}
@@ -470,7 +470,7 @@ export default function DoctorsDirectoryPage() {
                 className={`px-3 py-1.5 text-xs font-medium rounded-full transition-all active:scale-95 ${
                   selectedSpecialty === spec.value
                     ? "bg-[var(--leaf)] text-[var(--leaf-foreground)] shadow-sm"
-                    : "bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:bg-stone-100"
+                    : "bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
                 }`}
               >
                 {spec.label}
@@ -483,20 +483,20 @@ export default function DoctorsDirectoryPage() {
             <span className="text-[var(--muted-foreground)] font-medium">Mode:</span>
             <button
               onClick={() => setConsultationMode("ALL")}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-medium border ${
+              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border transition-all ${
                 consultationMode === "ALL"
-                  ? "bg-[var(--foreground)] text-white border-[var(--foreground)]"
-                  : "border-[var(--border)] text-[var(--foreground)]"
+                  ? "bg-[var(--foreground)] text-[var(--background)] border-[var(--foreground)] shadow-xs"
+                  : "border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
               }`}
             >
               All Modes
             </button>
             <button
               onClick={() => setConsultationMode("IN_CLINIC")}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-medium border flex items-center gap-1 ${
+              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border flex items-center gap-1 transition-all ${
                 consultationMode === "IN_CLINIC"
-                  ? "bg-[var(--foreground)] text-white border-[var(--foreground)]"
-                  : "border-[var(--border)] text-[var(--foreground)]"
+                  ? "bg-[var(--foreground)] text-[var(--background)] border-[var(--foreground)] shadow-xs"
+                  : "border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
               }`}
             >
               <Building className="size-3" />
@@ -504,10 +504,10 @@ export default function DoctorsDirectoryPage() {
             </button>
             <button
               onClick={() => setConsultationMode("VIDEO")}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-medium border flex items-center gap-1 ${
+              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold border flex items-center gap-1 transition-all ${
                 consultationMode === "VIDEO"
-                  ? "bg-[var(--foreground)] text-white border-[var(--foreground)]"
-                  : "border-[var(--border)] text-[var(--foreground)]"
+                  ? "bg-[var(--foreground)] text-[var(--background)] border-[var(--foreground)] shadow-xs"
+                  : "border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
               }`}
             >
               <Video className="size-3" />
@@ -658,7 +658,7 @@ export default function DoctorsDirectoryPage() {
                           className={`px-3 py-1.5 text-xs font-semibold rounded-xl border transition-all active:scale-95 ${
                             isSelected && selectedDate === d.date
                               ? "bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)] shadow-sm"
-                              : "bg-[var(--card)] border-[var(--border)] text-[var(--foreground)] hover:bg-stone-100"
+                              : "bg-[var(--card)] border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--surface-secondary)]"
                           }`}
                         >
                           {d.label}
