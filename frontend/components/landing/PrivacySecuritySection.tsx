@@ -1,26 +1,21 @@
 import React from "react";
-import { Lock, EyeOff, ShieldCheck, FileCheck } from "lucide-react";
 import { ClayCard } from "@/components/ui/ClayCard";
 
 export function PrivacySecuritySection() {
   const points = [
     {
-      icon: EyeOff,
       title: "Anonymous Assessment Option",
       description: "Screen for PCOS risk without creating an account or providing personally identifiable information (PII).",
     },
     {
-      icon: Lock,
       title: "End-to-End Encryption",
       description: "Health telemetry and assessment inputs are encrypted in transit via TLS 1.3 and at rest with AES-256.",
     },
     {
-      icon: ShieldCheck,
       title: "Zero Data Commercialization",
       description: "We never monetize, share, or sell health data. Your biological indicators belong strictly to you.",
     },
     {
-      icon: FileCheck,
       title: "Clinical Consent Architecture",
       description: "Only you decide if and when to generate a clinical handover summary for your chosen doctor.",
     },
@@ -39,22 +34,16 @@ export function PrivacySecuritySection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-          {points.map((pt, idx) => {
-            const Icon = pt.icon;
-            return (
-              <ClayCard key={idx} className="p-6">
-                <div className="clay-icon-tile size-11 text-[var(--leaf)] mb-4 shadow-md">
-                  <Icon className="size-5" />
-                </div>
-                <h3 className="text-sm font-bold font-display text-[var(--foreground)] mb-1.5">
-                  {pt.title}
-                </h3>
-                <p className="text-xs text-[var(--muted-foreground)] leading-relaxed">
-                  {pt.description}
-                </p>
-              </ClayCard>
-            );
-          })}
+          {points.map((pt, idx) => (
+            <ClayCard key={idx} className="p-6">
+              <h3 className="text-sm font-bold font-display text-[var(--foreground)] mb-1.5">
+                {pt.title}
+              </h3>
+              <p className="text-xs text-[var(--muted-foreground)] leading-relaxed">
+                {pt.description}
+              </p>
+            </ClayCard>
+          ))}
         </div>
       </div>
     </section>

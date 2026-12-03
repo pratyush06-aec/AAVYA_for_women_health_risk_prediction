@@ -1,13 +1,11 @@
 import React from "react";
-import { HeartPulse, Sparkles, Utensils, GitFork, Check } from "lucide-react";
+import { Check } from "lucide-react";
 import { ClayCard } from "@/components/ui/ClayCard";
 
 export function BiomarkerQuadrantSection() {
   const quadrants = [
     {
       title: "Quadrant 1: Clinical & Menstrual",
-      icon: HeartPulse,
-      accent: "text-[var(--primary)]",
       description: "Foundational endocrine and gynecological cycle parameters.",
       features: [
         "Cycle regularity & cycle duration (days)",
@@ -19,8 +17,6 @@ export function BiomarkerQuadrantSection() {
     },
     {
       title: "Quadrant 2: Phenotypic & Endocrine",
-      icon: Sparkles,
-      accent: "text-[var(--leaf)]",
       description: "Visible physical manifestations of hyperandrogenism.",
       features: [
         "Hirsutism (excessive facial & body hair growth)",
@@ -32,8 +28,6 @@ export function BiomarkerQuadrantSection() {
     },
     {
       title: "Quadrant 3: Lifestyle & Contextual",
-      icon: Utensils,
-      accent: "text-[var(--gold-foreground)]",
       description: "Environmental and behavioral dynamics unique to Indian lifestyle.",
       features: [
         "Fast food consumption frequency & dietary habits",
@@ -45,8 +39,6 @@ export function BiomarkerQuadrantSection() {
     },
     {
       title: "Quadrant 4: Intergenerational Hereditary",
-      icon: GitFork,
-      accent: "text-[var(--primary)]",
       description: "Multi-generational familial endocrine transmission patterns.",
       features: [
         "First-degree maternal PCOS & irregular cycle lineage",
@@ -71,21 +63,14 @@ export function BiomarkerQuadrantSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {quadrants.map((quad, idx) => {
-            const Icon = quad.icon;
-            return (
-              <ClayCard key={idx} className="p-7 flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex items-center gap-3">
-                      <div className="clay-icon-tile size-11 shadow-md">
-                        <Icon className={`size-5 ${quad.accent}`} />
-                      </div>
-                      <h3 className="text-lg font-bold font-display text-[var(--foreground)]">
-                        {quad.title}
-                      </h3>
-                    </div>
-                  </div>
+          {quadrants.map((quad, idx) => (
+            <ClayCard key={idx} className="p-7 flex flex-col justify-between">
+              <div>
+                <div className="mb-4">
+                  <h3 className="text-lg font-bold font-display text-[var(--foreground)]">
+                    {quad.title}
+                  </h3>
+                </div>
 
                   <p className="text-xs sm:text-sm text-[var(--muted-foreground)] mb-5">
                     {quad.description}
@@ -103,8 +88,7 @@ export function BiomarkerQuadrantSection() {
                   </ul>
                 </div>
               </ClayCard>
-            );
-          })}
+          ))}
         </div>
       </div>
     </section>

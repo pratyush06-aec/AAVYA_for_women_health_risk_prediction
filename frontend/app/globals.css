@@ -402,32 +402,6 @@ textarea:focus {
     -4px -4px 12px rgba(255, 255, 255, 1);
 }
 
-.clay-icon-tile {
-  border-radius: var(--radius-md);
-  background: linear-gradient(
-    145deg,
-    #FFF9F5 0%,
-    #FCE8E0 100%
-  );
-  box-shadow:
-    0 6px 16px rgba(178, 95, 105, 0.22),
-    0 2px 6px rgba(178, 95, 105, 0.12),
-    -4px -4px 12px rgba(255, 255, 255, 0.95),
-    inset 0 1px 1.5px rgba(255, 255, 255, 1);
-  border: 1px solid rgba(255, 245, 240, 0.90);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: var(--transition-smooth);
-}
-
-.clay-icon-tile:hover {
-  transform: translateY(-2px);
-  box-shadow:
-    0 8px 20px rgba(178, 95, 105, 0.28),
-    -5px -5px 14px rgba(255, 255, 255, 1);
-}
-
 .clay-inset-well {
   background: var(--surface-secondary);
   border: 1px solid rgba(189, 115, 125, 0.14);
@@ -853,29 +827,6 @@ textarea:focus {
     0 6px 16px rgba(5, 2, 8, 0.55),
     -4px -4px 12px rgba(150, 100, 132, 0.20),
     inset 0 1px 1.5px rgba(244, 215, 225, 0.30) !important;
-}
-
-[data-theme="dark"] .clay-icon-tile {
-  background: linear-gradient(
-    145deg,
-    #382739 0%,
-    #251A27 100%
-  ) !important;
-  border: 1px solid rgba(244, 215, 225, 0.18) !important;
-  box-shadow:
-    0 6px 18px rgba(5, 2, 8, 0.50),
-    0 2px 6px rgba(5, 2, 8, 0.30),
-    -4px -4px 14px rgba(135, 90, 120, 0.15),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.25),
-    inset 0 -2px 4px rgba(10, 5, 14, 0.45) !important;
-}
-
-[data-theme="dark"] .clay-icon-tile:hover {
-  transform: translateY(-2px);
-  box-shadow:
-    0 8px 22px rgba(5, 2, 8, 0.60),
-    -5px -5px 16px rgba(150, 100, 132, 0.22),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.32) !important;
 }
 
 /* ==========================================

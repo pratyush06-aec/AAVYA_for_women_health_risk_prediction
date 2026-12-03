@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useUser } from "@clerk/nextjs";
-import { ArrowRight, Activity, Sparkles, Dna } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ClayButton } from "@/components/ui/ClayButton";
 import "./HeroAboutScreen.css";
 
@@ -209,9 +209,6 @@ export function HeroSection() {
                     <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                       {/* Pillar 1: Ovulatory & Menstrual Patterns */}
                       <div className="aavya-monitor-pillar p-4.5 transition-transform duration-200 hover:-translate-y-1">
-                        <div className="clay-icon-tile size-11 mb-3 text-[var(--leaf)]">
-                          <Activity className="size-5 shrink-0" />
-                        </div>
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           1. Ovulatory Dysfunction
                         </h3>
@@ -225,9 +222,6 @@ export function HeroSection() {
 
                       {/* Pillar 2: Androgen Excess */}
                       <div className="aavya-monitor-pillar p-4.5 transition-transform duration-200 hover:-translate-y-1">
-                        <div className="clay-icon-tile size-11 mb-3 text-[var(--deep-rose)]">
-                          <Sparkles className="size-5 shrink-0" />
-                        </div>
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           2. Hyperandrogenism
                         </h3>
@@ -241,9 +235,6 @@ export function HeroSection() {
 
                       {/* Pillar 3: Polycystic Ovarian Morphology & Metabolism */}
                       <div className="aavya-monitor-pillar p-4.5 transition-transform duration-200 hover:-translate-y-1 sm:col-span-2 lg:col-span-1">
-                        <div className="clay-icon-tile size-11 mb-3 text-[var(--dark-text)]">
-                          <Dna className="size-5 shrink-0" />
-                        </div>
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           3. Ovarian &amp; Metabolic Triad
                         </h3>
