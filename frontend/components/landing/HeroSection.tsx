@@ -172,19 +172,19 @@ export function HeroSection() {
               <div className="aavya-monitor-bezel">
                 {/* Subtle Top Bezel Camera Dot */}
                 <div className="flex justify-center pb-1.5" aria-hidden="true">
-                  <span className="size-1.5 rounded-full bg-white/25 ring-1 ring-white/10" />
+                  <span className="size-1.5 rounded-full bg-[var(--primary)]/45 ring-1 ring-white/30" />
                 </div>
 
                 {/* Translucent Display Screen */}
                 <div className="aavya-monitor-screen">
                   {/* Minimal Screen Chrome Bar */}
-                  <div className="px-4 py-2 border-b border-[var(--border)]/70 bg-[var(--surface-primary)]/35 backdrop-blur-md flex items-center justify-between">
+                  <div className="px-4 py-2 border-b border-[var(--border)] bg-[var(--surface-secondary)]/65 backdrop-blur-md flex items-center justify-between">
                     <div className="flex items-center gap-1.5" aria-hidden="true">
-                      <span className="size-2 rounded-full bg-[var(--deep-rose)]/65" />
-                      <span className="size-2 rounded-full bg-[var(--gold)]/65" />
-                      <span className="size-2 rounded-full bg-[var(--leaf)]/65" />
+                      <span className="size-2 rounded-full bg-[var(--deep-rose)]/75" />
+                      <span className="size-2 rounded-full bg-[var(--gold)]/85" />
+                      <span className="size-2 rounded-full bg-[var(--leaf)]/75" />
                     </div>
-                    <span className="text-[11px] font-medium text-[var(--muted-foreground)]">
+                    <span className="text-[11px] font-medium text-[var(--secondary-foreground)]">
                       aavya.health/pcos-overview
                     </span>
                     <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--leaf)]">
@@ -199,7 +199,7 @@ export function HeroSection() {
                       <h2 className="text-2xl sm:text-3xl font-bold font-display text-[var(--foreground)] tracking-tight">
                         What is Polycystic Ovary Syndrome (PCOS)?
                       </h2>
-                      <p className="text-sm text-[var(--muted-foreground)] mt-1.5 max-w-2xl leading-relaxed">
+                      <p className="text-sm text-[var(--secondary-foreground)] mt-1.5 max-w-2xl leading-relaxed">
                         PCOS is a complex, whole-body endocrine and metabolic condition affecting an estimated{" "}
                         <span className="font-semibold text-[var(--foreground)]">1 in 5 Indian women</span>. Far beyond just ovaries, it influences insulin regulation, hormone synthesis, cycles, and hereditary risk.
                       </p>
@@ -212,7 +212,7 @@ export function HeroSection() {
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           1. Ovulatory Dysfunction
                         </h3>
-                        <p className="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
+                        <p className="text-xs text-[var(--secondary-foreground)] mt-1.5 leading-relaxed">
                           Infrequent, irregular, or missed menstrual cycles (&gt;35 days or &lt;8 periods/year). Chronic anovulation impacts natural progesterone balance and reproductive health.
                         </p>
                         <span className="inline-block mt-3 text-[11px] font-semibold text-[var(--leaf)]">
@@ -225,7 +225,7 @@ export function HeroSection() {
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           2. Hyperandrogenism
                         </h3>
-                        <p className="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
+                        <p className="text-xs text-[var(--secondary-foreground)] mt-1.5 leading-relaxed">
                           Elevated androgen (testosterone/DHEA-S) levels manifesting physically as hirsutism (excess facial and body hair), persistent cystic acne, and androgenic alopecia.
                         </p>
                         <span className="inline-block mt-3 text-[11px] font-semibold text-[var(--deep-rose)]">
@@ -238,10 +238,10 @@ export function HeroSection() {
                         <h3 className="font-display font-bold text-sm text-[var(--foreground)]">
                           3. Ovarian &amp; Metabolic Triad
                         </h3>
-                        <p className="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
+                        <p className="text-xs text-[var(--secondary-foreground)] mt-1.5 leading-relaxed">
                           Ultrasound appearance of multiple immature follicles (&quot;string-of-pearls&quot;) paired with insulin resistance in over 70% of cases, driving fatigue and weight shifts.
                         </p>
-                        <span className="inline-block mt-3 text-[11px] font-semibold text-[var(--dark-text)]">
+                        <span className="inline-block mt-3 text-[11px] font-semibold text-[var(--foreground)]">
                           Marker: PCOM &amp; Insulin Resistance
                         </span>
                       </div>

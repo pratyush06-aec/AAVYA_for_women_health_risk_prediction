@@ -142,7 +142,7 @@ export function getClerkAppearance(resolvedTheme: "light" | "dark", includeAvata
           colorMuted: "#F3CBC1",
           colorInput: "#FFF8F4",
           colorInputForeground: "#352326",
-          colorBorder: "rgba(189, 115, 125, 0.22)",
+          colorBorder: "rgba(189, 115, 125, 0.34)",
           borderRadius: "20px",
         },
     elements: includeAvatarBox

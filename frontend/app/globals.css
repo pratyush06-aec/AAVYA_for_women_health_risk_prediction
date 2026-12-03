@@ -856,6 +856,28 @@ textarea:focus {
 }
 
 /* ==========================================
+   LIGHT CLERK COMPONENT OPTION DIVIDERS
+   ========================================== */
+
+.cl-userButtonPopoverMain .cl-userPreview {
+  border-bottom: 1px solid rgba(189, 115, 125, 0.28) !important;
+}
+
+.cl-userButtonPopoverActionButton,
+.cl-userButtonPopoverCustomItemButton {
+  border-bottom: 1px solid rgba(189, 115, 125, 0.24) !important;
+}
+
+.cl-userButtonPopoverActions > :last-child,
+.cl-userButtonPopoverActions > .cl-userButtonPopoverActionButton:last-of-type {
+  border-bottom: none !important;
+}
+
+.cl-userButtonPopoverFooter {
+  border-top: 1px solid rgba(189, 115, 125, 0.30) !important;
+}
+
+/* ==========================================
    DARK CLERK COMPONENT SURFACES
    ========================================== */
 
@@ -898,10 +920,18 @@ textarea:focus {
   color: #DFCCD9 !important;
 }
 
+[data-theme="dark"] .cl-userButtonPopoverMain .cl-userPreview {
+  border-bottom: 1px solid rgba(248, 222, 232, 0.20) !important;
+}
+
 [data-theme="dark"] .cl-userButtonPopoverActionButton,
 [data-theme="dark"] .cl-userButtonPopoverCustomItemButton {
   color: #FAF0F3 !important;
-  border-color: rgba(248, 222, 232, 0.14) !important;
+  border-bottom: 1px solid rgba(248, 222, 232, 0.16) !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverActions > :last-child {
+  border-bottom: none !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverActionButton:hover,

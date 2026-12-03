@@ -25,10 +25,14 @@ export default function HomePage() {
           { id: "assessment-preview", label: "Inference Engine", children: <AssessmentPreviewSection /> },
           { id: "physicians", label: "Specialists", children: <DoctorNetworkSection /> },
           { id: "privacy", label: "Privacy & Security", children: <PrivacySecuritySection /> },
-          { id: "faq", label: "FAQ", children: <FaqSection /> },
-          { id: "footer", label: "Stay Connected", children: <AavyaFooter /> },
         ]}
       />
+
+      {/* Unified Closing Band: FAQ & Footer rendered as one section without card-deck layer styling */}
+      <div className="relative z-10 bg-transparent">
+        <FaqSection />
+        <AavyaFooter />
+      </div>
     </main>
   );
 }
