@@ -30,9 +30,9 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
       const vh = window.innerHeight || 800;
       slideRefs.current.forEach((el, idx) => {
         if (!el) return;
-        // Short cards pin below the navbar; tall cards scroll completely before pinning at their bottom edge
-        const idealTop = idx === 0 ? 0 : 84;
-        const maxStickyTop = vh - el.offsetHeight - 14;
+        // Short cards pin cleanly below the navbar; tall cards scroll completely before pinning
+        const idealTop = idx === 0 ? 0 : 88;
+        const maxStickyTop = vh - el.offsetHeight - 12;
         const stickyTop = el.offsetHeight >= vh - 96 ? maxStickyTop : idealTop;
         el.style.setProperty("--sticky-top", `${Math.round(stickyTop)}px`);
       });
