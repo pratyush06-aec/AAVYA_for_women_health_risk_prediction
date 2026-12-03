@@ -1,143 +1,143 @@
 .aavya-cascade-stage {
   position: relative;
   width: 100%;
-  max-width: 1160px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 58px 0 132px 21%;
-  perspective: 2000px;
+  padding: 36px 0 88px 13%;
+  perspective: 1800px;
 }
 
-/* Shared translucent glassmorphism plane matching website theme */
+/* Sequential translucent glassmorphism back-layers (subtle nod to reference cascade) */
 .aavya-glass-plane {
   border-radius: 18px;
-  border: 1px solid rgba(189, 115, 125, 0.32);
+  border: 1px solid rgba(189, 115, 125, 0.24);
   background: linear-gradient(
     145deg,
-    rgba(255, 240, 234, 0.62) 0%,
-    rgba(245, 206, 195, 0.32) 100%
+    rgba(255, 240, 234, 0.36) 0%,
+    rgba(245, 206, 195, 0.14) 100%
   );
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   box-shadow:
-    0 20px 44px rgba(130, 72, 80, 0.16),
-    inset 0 1px 1px rgba(255, 255, 255, 0.72);
+    0 16px 36px rgba(130, 72, 80, 0.10),
+    inset 0 1px 1px rgba(255, 255, 255, 0.55);
   overflow: hidden;
 }
 
 [data-theme="dark"] .aavya-glass-plane {
-  border-color: rgba(244, 215, 225, 0.24);
+  border-color: rgba(244, 215, 225, 0.16);
   background: linear-gradient(
     145deg,
-    rgba(63, 45, 64, 0.54) 0%,
-    rgba(30, 21, 34, 0.34) 100%
+    rgba(63, 45, 64, 0.30) 0%,
+    rgba(30, 21, 34, 0.16) 100%
   );
   box-shadow:
-    0 24px 52px rgba(4, 2, 7, 0.56),
-    inset 0 1px 1px rgba(244, 215, 225, 0.22);
+    0 18px 40px rgba(4, 2, 7, 0.38),
+    inset 0 1px 1px rgba(244, 215, 225, 0.14);
 }
 
-/* Layer 1: Metallic Laptop Lid (Back-Left) */
+/* Layer 1: Soft Metallic Laptop Lid Edge (Back-Left) */
 .aavya-laptop-lid {
   position: absolute;
   left: 0;
-  bottom: 128px;
-  width: 53%;
-  height: 62%;
+  bottom: 84px;
+  width: 48%;
+  height: 60%;
   z-index: 1;
-  border-radius: 20px 20px 6px 6px;
-  padding: 3px;
-  background: linear-gradient(145deg, #e7eaef 0%, #bcc3ce 45%, #8c95a3 100%);
-  transform: perspective(1600px) rotateY(15deg);
+  border-radius: 18px 18px 6px 6px;
+  padding: 2.5px;
+  background: linear-gradient(
+    145deg,
+    rgba(231, 234, 239, 0.72) 0%,
+    rgba(188, 195, 206, 0.48) 50%,
+    rgba(140, 149, 163, 0.34) 100%
+  );
+  transform: perspective(1600px) rotateY(10deg);
   transform-origin: left bottom;
-  box-shadow:
-    -8px 20px 42px rgba(110, 62, 70, 0.2),
-    inset 0 1px 1px rgba(255, 255, 255, 0.78);
+  box-shadow: -6px 14px 32px rgba(110, 62, 70, 0.14);
   pointer-events: none;
 }
 
 [data-theme="dark"] .aavya-laptop-lid {
-  background: linear-gradient(145deg, #68596d 0%, #3d3142 50%, #241b28 100%);
+  background: linear-gradient(
+    145deg,
+    rgba(104, 89, 109, 0.65) 0%,
+    rgba(61, 49, 66, 0.45) 50%,
+    rgba(36, 27, 40, 0.32) 100%
+  );
   box-shadow:
-    -10px 24px 50px rgba(4, 2, 7, 0.68),
-    inset 0 1px 1px rgba(244, 215, 225, 0.3);
+    -8px 18px 36px rgba(4, 2, 7, 0.45),
+    inset 0 1px 1px rgba(244, 215, 225, 0.2);
 }
 
 .aavya-laptop-lid-inner {
   width: 100%;
   height: 100%;
-  border-radius: 17px 17px 4px 4px;
-  background: #23181d;
-  padding: 8px;
+  border-radius: 15.5px 15.5px 4px 4px;
+  background: rgba(35, 24, 29, 0.58);
+  padding: 6px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 [data-theme="dark"] .aavya-laptop-lid-inner {
-  background: #140e16;
+  background: rgba(20, 14, 22, 0.56);
 }
 
 .aavya-laptop-base-screen {
   width: 100%;
   height: 100%;
   border-radius: 10px;
-  background: var(--surface-primary);
+  background: rgba(245, 206, 195, 0.34);
   border: 1px solid var(--border);
-  padding: 16px;
+  padding: 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
 [data-theme="dark"] .aavya-laptop-base-screen {
-  background: linear-gradient(160deg, #211725 0%, #2b1e30 100%);
+  background: linear-gradient(
+    160deg,
+    rgba(33, 23, 37, 0.45) 0%,
+    rgba(43, 30, 48, 0.30) 100%
+  );
 }
 
-/* Layer 2: Translucent Floating Screen (Step 2) */
+/* Layer 2: Single Gentle Sequential Floating Glass Screen */
 .aavya-floating-layer-2 {
   position: absolute;
   left: 6.5%;
-  top: 38px;
-  width: 55%;
-  height: 62%;
+  top: 18px;
+  width: 56%;
+  height: 64%;
   z-index: 2;
-  transform: perspective(1600px) rotateY(12deg) rotateX(2deg);
+  transform: perspective(1600px) rotateY(7deg);
   transform-origin: left center;
   pointer-events: none;
 }
 
-/* Layer 3: Translucent Floating Screen (Step 3) */
-.aavya-floating-layer-3 {
-  position: absolute;
-  left: 13.5%;
-  top: 16px;
-  width: 60%;
-  height: 66%;
-  z-index: 3;
-  transform: perspective(1600px) rotateY(9deg) rotateX(1deg);
-  transform-origin: left center;
-  pointer-events: none;
-}
-
-/* Layer 4: Frontmost Elevated Screen (Complete Interactive Assessment) */
+/* Frontmost Elevated Translucent Screen (Interactive Assessment) */
 .aavya-front-elevated-screen {
   position: relative;
   z-index: 10;
   border-radius: 20px;
-  border: 1.5px solid rgba(189, 115, 125, 0.38);
+  border: 1px solid rgba(189, 115, 125, 0.32);
   background: linear-gradient(
     155deg,
-    rgba(255, 244, 240, 0.88) 0%,
-    rgba(248, 216, 206, 0.78) 100%
+    rgba(255, 244, 240, 0.58) 0%,
+    rgba(248, 216, 206, 0.44) 100%
   );
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   box-shadow:
-    0 32px 72px rgba(130, 72, 80, 0.24),
-    0 8px 20px rgba(130, 72, 80, 0.12),
-    inset 0 1px 1.5px rgba(255, 255, 255, 0.85);
+    0 24px 54px rgba(130, 72, 80, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.72);
   overflow: hidden;
-  transform: perspective(1800px) rotateY(4deg);
+  transform: perspective(1800px) rotateY(2.5deg);
   transform-origin: right center;
-  transition: transform 320ms cubic-bezier(0.23, 1, 0.32, 1),
-              box-shadow 320ms cubic-bezier(0.23, 1, 0.32, 1);
+  transition: transform 280ms cubic-bezier(0.23, 1, 0.32, 1),
+              box-shadow 280ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .aavya-front-elevated-screen:hover,
@@ -146,47 +146,68 @@
 }
 
 [data-theme="dark"] .aavya-front-elevated-screen {
-  border-color: rgba(244, 215, 225, 0.28);
+  border-color: rgba(244, 215, 225, 0.20);
   background: linear-gradient(
     155deg,
-    rgba(42, 30, 46, 0.90) 0%,
-    rgba(27, 19, 31, 0.86) 100%
+    rgba(42, 30, 46, 0.58) 0%,
+    rgba(27, 19, 31, 0.48) 100%
   );
   box-shadow:
-    0 36px 80px rgba(4, 2, 7, 0.72),
-    0 8px 24px rgba(4, 2, 7, 0.45),
-    inset 0 1px 1.5px rgba(244, 215, 225, 0.24);
+    0 26px 60px rgba(4, 2, 7, 0.52),
+    inset 0 1px 1px rgba(244, 215, 225, 0.18);
 }
 
-/* 3D Angled Metallic Keyboard + Trackpad Deck */
+/* Inner translucent clay cards inside the laptop screen */
+.aavya-screen-panel {
+  border-radius: 16px;
+  border: 1px solid rgba(189, 115, 125, 0.22);
+  background: rgba(255, 242, 237, 0.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(164, 91, 102, 0.08);
+}
+
+[data-theme="dark"] .aavya-screen-panel {
+  border-color: rgba(244, 215, 225, 0.14);
+  background: linear-gradient(
+    145deg,
+    rgba(41, 30, 44, 0.58) 0%,
+    rgba(31, 22, 35, 0.46) 100%
+  );
+  box-shadow:
+    0 10px 26px rgba(5, 2, 8, 0.32),
+    inset 0 1px 1px rgba(244, 215, 225, 0.10);
+}
+
+/* Compact 3D Angled Metallic Keyboard + Trackpad Deck */
 .aavya-laptop-deck-wrap {
   position: absolute;
   left: 0;
-  bottom: 16px;
-  width: 72%;
-  height: 112px;
+  bottom: 14px;
+  width: 68%;
+  height: 76px;
   z-index: 4;
-  perspective: 950px;
+  perspective: 900px;
   pointer-events: none;
 }
 
 .aavya-laptop-deck {
   width: 100%;
   height: 100%;
-  border-radius: 6px 10px 22px 20px;
+  border-radius: 6px 10px 18px 18px;
   background: linear-gradient(
     170deg,
-    #d6dbe3 0%,
-    #b7bfcb 46%,
-    #8c95a3 100%
+    rgba(214, 219, 227, 0.85) 0%,
+    rgba(183, 191, 203, 0.72) 50%,
+    rgba(140, 149, 163, 0.65) 100%
   );
-  border: 1px solid rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.55);
   box-shadow:
-    0 22px 44px rgba(100, 56, 64, 0.28),
-    inset 0 2px 3px rgba(255, 255, 255, 0.72);
-  transform: rotateX(58deg) rotateY(5deg);
+    0 16px 32px rgba(100, 56, 64, 0.20),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.65);
+  transform: rotateX(56deg) rotateY(4deg);
   transform-origin: top left;
-  padding: 12px 26px 10px;
+  padding: 8px 20px 6px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -196,37 +217,37 @@
 [data-theme="dark"] .aavya-laptop-deck {
   background: linear-gradient(
     170deg,
-    #5d4e63 0%,
-    #3b2f41 48%,
-    #231a27 100%
+    rgba(93, 78, 99, 0.78) 0%,
+    rgba(59, 47, 65, 0.68) 50%,
+    rgba(35, 26, 39, 0.64) 100%
   );
-  border-color: rgba(244, 215, 225, 0.22);
+  border-color: rgba(244, 215, 225, 0.18);
   box-shadow:
-    0 28px 56px rgba(4, 2, 7, 0.8),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.26);
+    0 20px 42px rgba(4, 2, 7, 0.58),
+    inset 0 1px 1.5px rgba(244, 215, 225, 0.22);
 }
 
 .aavya-keyboard-well {
   width: 82%;
-  height: 46px;
-  border-radius: 6px;
-  background: rgba(34, 22, 28, 0.76);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 5px 8px;
+  height: 32px;
+  border-radius: 5px;
+  background: rgba(34, 22, 28, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 4px 6px;
   display: grid;
-  grid-template-rows: repeat(4, 1fr);
-  gap: 3px;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2.5px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.38);
 }
 
 [data-theme="dark"] .aavya-keyboard-well {
-  background: rgba(14, 9, 17, 0.85);
+  background: rgba(14, 9, 17, 0.74);
 }
 
 .aavya-key-row {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 3px;
+  gap: 2.5px;
 }
 
 .aavya-key {
@@ -239,118 +260,105 @@
 }
 
 .aavya-trackpad {
-  width: 30%;
-  height: 26px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.24);
-  border: 1px solid rgba(53, 35, 38, 0.15);
-  box-shadow: inset 0 1px 2px rgba(53, 35, 38, 0.12);
+  width: 28%;
+  height: 18px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(53, 35, 38, 0.14);
 }
 
 [data-theme="dark"] .aavya-trackpad {
   background: rgba(244, 215, 225, 0.08);
-  border-color: rgba(244, 215, 225, 0.16);
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+  border-color: rgba(244, 215, 225, 0.14);
 }
 
-/* Front metallic edge lip + glossy surface reflection */
 .aavya-laptop-reflection {
   position: absolute;
   left: 2%;
   bottom: 0;
-  width: 68%;
-  height: 30px;
+  width: 64%;
+  height: 22px;
   border-radius: 999px;
   background: radial-gradient(
     ellipse at center,
-    rgba(164, 91, 102, 0.24) 0%,
+    rgba(164, 91, 102, 0.18) 0%,
     transparent 74%
   );
-  filter: blur(6px);
+  filter: blur(5px);
   pointer-events: none;
 }
 
 [data-theme="dark"] .aavya-laptop-reflection {
   background: radial-gradient(
     ellipse at center,
-    rgba(213, 141, 164, 0.2) 0%,
-    rgba(5, 2, 8, 0.6) 45%,
+    rgba(213, 141, 164, 0.16) 0%,
+    rgba(5, 2, 8, 0.45) 45%,
     transparent 76%
   );
 }
 
-/* Tablet & Mobile: Stack cleanly without horizontal squeeze */
 @media (max-width: 1023px) {
   .aavya-cascade-stage {
-    padding: 36px 0 76px;
+    padding: 24px 0 60px;
   }
 
   .aavya-laptop-lid {
     left: 2%;
     bottom: auto;
-    top: 12px;
+    top: 8px;
     width: 78%;
-    height: 220px;
-    transform: perspective(1400px) rotateY(8deg);
+    height: 180px;
+    transform: perspective(1400px) rotateY(6deg);
   }
 
   .aavya-floating-layer-2 {
-    left: 6%;
-    top: 22px;
+    left: 7%;
+    top: 16px;
     width: 82%;
-    height: 200px;
-    transform: perspective(1400px) rotateY(5deg);
-  }
-
-  .aavya-floating-layer-3 {
-    left: 10%;
-    top: 32px;
-    width: 85%;
-    height: 200px;
-    transform: perspective(1400px) rotateY(3deg);
+    height: 170px;
+    transform: perspective(1400px) rotateY(4deg);
   }
 
   .aavya-front-elevated-screen {
     transform: none;
-    margin-top: 28px;
+    margin-top: 20px;
   }
 
   .aavya-laptop-deck-wrap {
     left: 8%;
-    bottom: 14px;
+    bottom: 12px;
     width: 84%;
-    height: 64px;
+    height: 52px;
   }
 
   .aavya-laptop-deck {
     transform: rotateX(55deg);
-    padding: 8px 14px 6px;
+    padding: 6px 12px 5px;
   }
 
   .aavya-keyboard-well {
-    height: 24px;
+    height: 20px;
     gap: 2px;
   }
 
   .aavya-trackpad {
-    height: 14px;
+    height: 12px;
   }
 
   .aavya-laptop-reflection {
     left: 10%;
     width: 80%;
-    height: 18px;
+    height: 16px;
   }
 }
 
 @media (max-width: 640px) {
   .aavya-cascade-stage {
-    padding: 20px 0 46px;
+    padding: 12px 0 40px;
   }
 
   .aavya-laptop-lid,
-  .aavya-floating-layer-2,
-  .aavya-floating-layer-3 {
+  .aavya-floating-layer-2 {
     display: none;
   }
 
@@ -360,9 +368,9 @@
 
   .aavya-laptop-deck-wrap {
     left: 4%;
-    bottom: 10px;
+    bottom: 8px;
     width: 92%;
-    height: 44px;
+    height: 38px;
   }
 }
 
