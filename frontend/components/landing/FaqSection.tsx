@@ -56,9 +56,9 @@ export function FaqSection() {
   }, []);
 
   return (
-    <section id="faq" className="py-20 border-t border-[var(--border)]">
+    <section id="faq" className="pt-16 pb-8">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-14">
+        <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="text-3xl sm:text-4xl font-bold font-display text-[var(--foreground)]">
             Frequently Asked Questions
           </h2>
@@ -73,8 +73,8 @@ export function FaqSection() {
             return (
               <ClayCard
                 key={index}
-                className={`p-5 transition-all duration-200 cursor-pointer ${
-                  isOpen ? "ring-1 ring-[var(--primary)]/30 shadow-md" : ""
+                className={`p-5 transition-[box-shadow,border-color] duration-200 cursor-pointer ${
+                  isOpen ? "ring-1 ring-[var(--primary)]/35" : ""
                 }`}
                 onMouseEnter={() => setOpenIndex(index)}
                 onMouseLeave={() => setOpenIndex(null)}

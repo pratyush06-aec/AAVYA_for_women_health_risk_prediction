@@ -22,8 +22,8 @@ export function Navbar() {
   const isDoctor = role === "DOCTOR" || DESIGNATED_DOCTOR_EMAILS.includes(userEmail);
 
   return (
-    <header className="sticky top-3 sm:top-4 z-50 px-3 sm:px-6 w-full max-w-6xl mx-auto pointer-events-none transition-all duration-300">
-      <div className="clay-navbar pointer-events-auto rounded-full px-6 sm:px-8 h-16 flex items-center justify-between w-full transition-all duration-200 gap-4 sm:gap-6">
+    <header className="sticky top-3 sm:top-4 z-50 px-3 sm:px-6 w-full max-w-6xl mx-auto pointer-events-none transition-[padding] duration-300">
+      <div className="clay-navbar pointer-events-auto rounded-full px-6 sm:px-8 h-16 flex items-center justify-between w-full transition-[box-shadow,background-color] duration-200 gap-4 sm:gap-6">
         {/* Left: Brand Logo (Only AAVYA text) */}
         <div className="flex items-center shrink-0">
           <Link href="/" className="flex items-center group">
@@ -127,7 +127,7 @@ export function Navbar() {
 
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
-        <div className="pointer-events-auto mt-2 rounded-2xl border border-[var(--border)]/80 bg-[color-mix(in_oklab,var(--card)_92%,transparent)] backdrop-blur-xl px-5 py-4 shadow-xl space-y-4 md:hidden">
+        <div className="pointer-events-auto clay-card-flat mt-2 rounded-2xl backdrop-blur-xl px-5 py-4 space-y-4 md:hidden">
           <nav className="flex flex-col space-y-3 text-sm font-medium">
             <Link
               href={isSignedIn ? "/assessment" : "/sign-in?redirect_url=/assessment"}

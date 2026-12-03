@@ -120,29 +120,29 @@ export function getClerkAppearance(resolvedTheme: "light" | "dark", includeAvata
   return {
     variables: isDark
       ? {
-          colorPrimary: "#E49FB5",
+          colorPrimary: "#F6B8CA",
           colorPrimaryForeground: "#FFF9F6",
-          colorBackground: "#35283D",
-          colorForeground: "#FAF0F3",
-          colorMutedForeground: "#DFCCD9",
-          colorNeutral: "#FAF0F3",
-          colorMuted: "#3E2F47",
-          colorInput: "#281E2F",
-          colorInputForeground: "#FAF0F3",
-          colorBorder: "rgba(248, 222, 232, 0.20)",
+          colorBackground: "#583D53",
+          colorForeground: "#FFF8FA",
+          colorMutedForeground: "#F3DDE6",
+          colorNeutral: "#FFF8FA",
+          colorMuted: "#664860",
+          colorInput: "#3B2738",
+          colorInputForeground: "#FFF8FA",
+          colorBorder: "rgba(255, 226, 236, 0.24)",
           borderRadius: "20px",
         }
       : {
-          colorPrimary: "#BD737D",
+          colorPrimary: "#A84655",
           colorPrimaryForeground: "#FFF8F4",
-          colorBackground: "#F8D8CE",
-          colorForeground: "#352326",
-          colorMutedForeground: "#79585A",
-          colorNeutral: "#352326",
-          colorMuted: "#F3CBC1",
-          colorInput: "#FFF8F4",
-          colorInputForeground: "#352326",
-          colorBorder: "rgba(189, 115, 125, 0.34)",
+          colorBackground: "#F6CBC3",
+          colorForeground: "#2A171B",
+          colorMutedForeground: "#643F44",
+          colorNeutral: "#2A171B",
+          colorMuted: "#ECB5AF",
+          colorInput: "#FFF6F1",
+          colorInputForeground: "#2A171B",
+          colorBorder: "rgba(168, 70, 85, 0.38)",
           borderRadius: "20px",
         },
     elements: includeAvatarBox
@@ -163,13 +163,13 @@ export function useThemeInfo() {
         return {
           label: "Dark",
           switchLabel: "Theme: Dark (Switch to Light)",
-          icon: <Moon className="size-4 text-[#E6A9B8]" />,
+          icon: <Moon className="size-4 text-[#F6B8CA]" />,
         };
       case "light":
         return {
           label: "Light",
           switchLabel: "Theme: Light (Switch to System)",
-          icon: <Sun className="size-4 text-[#BD737D]" />,
+          icon: <Sun className="size-4 text-[#A84655]" />,
         };
       case "system":
         return {

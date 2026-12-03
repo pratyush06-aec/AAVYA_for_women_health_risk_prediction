@@ -68,21 +68,24 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
           el.style.setProperty("--slide-rx", "0deg");
           el.style.setProperty("--slide-rz", "0deg");
           el.style.setProperty("--slide-opacity", "1");
+          el.style.pointerEvents = "";
           return;
         }
 
         const dir = idx % 2 === 0 ? 1 : -1;
         const nextRect = idx < rects.length - 1 ? rects[idx + 1] : null;
+        const settleTop = Math.max(96, vh * 0.16);
 
-        // 1. Incoming draw motion: card glides out & up from the deck stack
-        if (idx > 0 && rect.top > vh * 0.16) {
-          const enter = clamp((vh - rect.top) / (vh * 0.84), 0, 1);
+        // 1. Incoming draw motion: card fades in & glides up from the deck stack
+        if (idx > 0 && rect.top > settleTop) {
+          const enter = clamp((vh - rect.top) / Math.max(1, vh - settleTop), 0, 1);
           const eased = 1 - Math.pow(1 - enter, 2.3);
+          const fadeInProgress = clamp((vh * 0.96 - rect.top) / Math.max(1, vh * 0.66), 0, 1);
+          const opacity = 1 - Math.pow(1 - fadeInProgress, 2.2);
           const scale = 0.90 + 0.10 * eased;
           const x = dir * (1 - eased) * enterSweepX;
           const y = (1 - eased) * 44;
           const rz = dir * (1 - eased) * 2.0;
-          const opacity = 0.45 + 0.55 * eased;
 
           el.style.setProperty("--slide-x", `${x.toFixed(1)}px`);
           el.style.setProperty("--slide-y", `${y.toFixed(1)}px`);
@@ -90,18 +93,19 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
           el.style.setProperty("--slide-rx", "0deg");
           el.style.setProperty("--slide-rz", `${rz.toFixed(2)}deg`);
           el.style.setProperty("--slide-opacity", opacity.toFixed(3));
+          el.style.pointerEvents = opacity < 0.08 ? "none" : "";
           return;
         }
 
-        // 2. Covered / receding motion: as next card overlaps this pinned card, sink back into deck
-        if (nextRect && nextRect.top < vh * 0.75) {
-          const cover = clamp((vh * 0.75 - nextRect.top) / (vh * 0.65), 0, 1);
+        // 2. Covered / receding motion: as next card overlaps this pinned card, smoothly fade out into deck
+        if (nextRect && nextRect.top < vh * 0.86) {
+          const cover = clamp((vh * 0.86 - nextRect.top) / (vh * 0.68), 0, 1);
           const easedCover = cover * cover * (3 - 2 * cover);
           const scale = 1 - 0.10 * easedCover;
           const x = -dir * easedCover * exitDriftX;
-          const y = -easedCover * 20;
+          const y = -easedCover * 24;
           const rx = -easedCover * 4.5;
-          const opacity = 1 - 0.54 * easedCover;
+          const opacity = 1 - easedCover;
 
           el.style.setProperty("--slide-x", `${x.toFixed(1)}px`);
           el.style.setProperty("--slide-y", `${y.toFixed(1)}px`);
@@ -109,6 +113,7 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
           el.style.setProperty("--slide-rx", `${rx.toFixed(2)}deg`);
           el.style.setProperty("--slide-rz", "0deg");
           el.style.setProperty("--slide-opacity", opacity.toFixed(3));
+          el.style.pointerEvents = opacity < 0.08 ? "none" : "";
           return;
         }
 
@@ -119,6 +124,7 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
         el.style.setProperty("--slide-rx", "0deg");
         el.style.setProperty("--slide-rz", "0deg");
         el.style.setProperty("--slide-opacity", "1");
+        el.style.pointerEvents = "";
       });
 
       setActiveIndex((prev) => (prev !== bestIdx ? bestIdx : prev));
@@ -183,7 +189,6 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
         {slides.map((slide, idx) => {
           const isLayered = idx > 0;
           const isAlt = idx % 2 === 0;
-          const isFooter = idx === slides.length - 1;
           return (
             <div
               key={slide.id}
@@ -193,9 +198,7 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
               style={{ zIndex: idx + 1 }}
               className={`aavya-carousel-slide ${
                 isLayered
-                  ? `aavya-carousel-slide--layered ${isAlt ? "aavya-carousel-slide--layered-alt" : ""} ${
-                      isFooter ? "aavya-carousel-slide--footer" : ""
-                    }`
+                  ? `aavya-carousel-slide--layered ${isAlt ? "aavya-carousel-slide--layered-alt" : ""}`
                   : ""
               }`}
             >
@@ -209,7 +212,7 @@ export function LayeredSectionCarousel({ slides }: LayeredSectionCarouselProps) 
       {/* Minimal Carousel Slide Indicator (Desktop XL) */}
       <nav
         aria-label="Page sections"
-        className="hidden xl:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-2 px-1.5 py-2.5 rounded-full bg-[var(--surface-primary)]/45 backdrop-blur-md border border-[var(--border)] shadow-sm"
+        className="hidden xl:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-2 px-2 py-2.5 rounded-full clay-navbar"
       >
         {slides.map((slide, idx) => {
           const isActive = activeIndex === idx;

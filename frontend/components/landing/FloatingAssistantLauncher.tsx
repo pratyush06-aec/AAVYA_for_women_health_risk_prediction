@@ -47,7 +47,7 @@ export function FloatingAssistantLauncher() {
     <div className="fixed bottom-6 right-6 z-50">
       {/* Slide-over Chat Box */}
       {isOpen && (
-        <div className="mb-3 w-[92vw] sm:w-[380px] h-[520px] rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-2xl flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-200">
+        <div className="mb-3 w-[92vw] sm:w-[380px] h-[520px] rounded-[28px] clay-card-flat p-0 flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-200">
           {/* Header */}
           <div className="bg-[var(--secondary)] border-b border-[var(--border)] p-4 flex items-center justify-between">
             <div className="flex items-center gap-2.5">

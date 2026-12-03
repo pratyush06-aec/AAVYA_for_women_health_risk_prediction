@@ -9,77 +9,89 @@
   padding: 2.5px;
   background: linear-gradient(
     145deg,
-    #FFF9F5 0%,
-    #F1D3CC 55%,
-    #DFB5B0 100%
+    #FFF7F2 0%,
+    #EBC0B8 55%,
+    #D69BA0 100%
   );
   box-shadow:
-    0 24px 56px rgba(164, 91, 102, 0.18),
+    0 24px 56px rgba(148, 62, 74, 0.22),
     inset 0 1px 1.5px rgba(255, 255, 255, 0.95);
 }
 
 [data-theme="dark"] .aavya-monitor-frame {
   background: linear-gradient(
     145deg,
-    rgba(116, 99, 124, 0.80) 0%,
-    rgba(77, 62, 84, 0.65) 50%,
-    rgba(52, 41, 59, 0.55) 100%
+    rgba(164, 122, 152, 0.85) 0%,
+    rgba(116, 82, 108, 0.72) 50%,
+    rgba(80, 54, 75, 0.65) 100%
   );
   box-shadow:
-    0 28px 64px rgba(10, 5, 16, 0.48),
-    inset 0 1px 1px rgba(248, 222, 232, 0.26);
+    0 28px 64px rgba(24, 10, 24, 0.42),
+    inset 0 1px 1px rgba(255, 228, 238, 0.28);
 }
 
 /* Slim inner display bezel harmonized with each theme */
 .aavya-monitor-bezel {
   border-radius: 21.5px;
-  background: linear-gradient(145deg, #EFCBC4 0%, #DFB5B0 100%);
+  background: linear-gradient(145deg, #E8B8B1 0%, #D4969A 100%);
   padding: 8px 8px 10px;
 }
 
 [data-theme="dark"] .aavya-monitor-bezel {
-  background: linear-gradient(145deg, #2D2234 0%, #241B2A 100%);
+  background: linear-gradient(145deg, #432D40 0%, #342131 100%);
 }
 
 /* Crisp frosted display screen aligned to website palette */
 .aavya-monitor-screen {
   border-radius: 13.5px;
-  border: 1px solid rgba(189, 115, 125, 0.28);
+  border: 1px solid rgba(168, 70, 85, 0.30);
   background: linear-gradient(
     155deg,
-    rgba(255, 246, 242, 0.96) 0%,
-    rgba(248, 216, 206, 0.92) 100%
+    rgba(255, 242, 237, 0.97) 0%,
+    rgba(246, 204, 195, 0.94) 100%
   );
   overflow: hidden;
   box-shadow: inset 0 1px 1.5px rgba(255, 255, 255, 0.85);
 }
 
 [data-theme="dark"] .aavya-monitor-screen {
-  border-color: rgba(248, 222, 232, 0.22);
+  border-color: rgba(255, 226, 236, 0.26);
   background: linear-gradient(
     155deg,
-    rgba(64, 49, 73, 0.94) 0%,
-    rgba(45, 34, 53, 0.92) 100%
+    rgba(98, 68, 92, 0.95) 0%,
+    rgba(76, 52, 72, 0.93) 100%
   );
-  box-shadow: inset 0 1px 1px rgba(248, 222, 232, 0.18);
+  box-shadow: inset 0 1px 1px rgba(255, 228, 238, 0.22);
 }
 
-/* Translucent pillar tiles inside the monitor screen */
+/* Translucent sculpted clay pillar tiles inside the monitor screen */
 .aavya-monitor-pillar {
-  border-radius: 16px;
-  border: 1px solid rgba(189, 115, 125, 0.24);
-  background: rgba(255, 248, 244, 0.78);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 245, 240, 0.85);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 250, 247, 0.88) 0%,
+    rgba(249, 226, 218, 0.82) 100%
+  );
   box-shadow:
-    inset 3px 3px 8px rgba(180, 105, 112, 0.10),
-    inset -3px -3px 8px rgba(255, 255, 255, 0.75);
+    6px 8px 18px rgba(164, 91, 102, 0.13),
+    -4px -4px 12px rgba(255, 255, 255, 0.78),
+    inset 1.5px 2px 4px rgba(255, 255, 255, 0.90),
+    inset -3px -3px 8px rgba(178, 105, 112, 0.10);
 }
 
 [data-theme="dark"] .aavya-monitor-pillar {
-  border-color: rgba(248, 222, 232, 0.18);
-  background: rgba(41, 30, 48, 0.82);
+  border-color: rgba(255, 226, 236, 0.24);
+  background: linear-gradient(
+    145deg,
+    rgba(112, 78, 105, 0.90) 0%,
+    rgba(84, 58, 80, 0.88) 100%
+  );
   box-shadow:
-    inset 3px 3px 8px rgba(10, 5, 16, 0.42),
-    inset -2px -2px 6px rgba(155, 110, 140, 0.14);
+    6px 8px 20px rgba(24, 10, 24, 0.34),
+    -4px -4px 12px rgba(215, 155, 185, 0.15),
+    inset 1.5px 2px 4px rgba(255, 228, 238, 0.22),
+    inset -3px -3px 8px rgba(32, 16, 32, 0.36);
 }
 
 /* Display stand neck & base */
@@ -106,11 +118,11 @@
 [data-theme="dark"] .aavya-monitor-neck {
   background: linear-gradient(
     180deg,
-    rgba(64, 51, 70, 0.90) 0%,
-    rgba(96, 80, 104, 0.86) 100%
+    rgba(102, 71, 96, 0.90) 0%,
+    rgba(146, 108, 136, 0.86) 100%
   );
-  border-color: rgba(248, 222, 232, 0.18);
-  box-shadow: inset 0 4px 8px rgba(10, 5, 16, 0.45);
+  border-color: rgba(255, 226, 236, 0.22);
+  box-shadow: inset 0 4px 8px rgba(24, 10, 24, 0.38);
 }
 
 .aavya-monitor-foot {
@@ -129,11 +141,11 @@
 [data-theme="dark"] .aavya-monitor-foot {
   background: linear-gradient(
     180deg,
-    rgba(110, 94, 118, 0.86) 0%,
-    rgba(58, 46, 65, 0.80) 100%
+    rgba(156, 116, 145, 0.88) 0%,
+    rgba(92, 64, 87, 0.82) 100%
   );
-  border-color: rgba(248, 222, 232, 0.22);
-  box-shadow: 0 12px 26px rgba(10, 5, 16, 0.48);
+  border-color: rgba(255, 226, 236, 0.26);
+  box-shadow: 0 12px 26px rgba(24, 10, 24, 0.42);
 }
 
 .aavya-monitor-shadow {
@@ -152,8 +164,8 @@
 [data-theme="dark"] .aavya-monitor-shadow {
   background: radial-gradient(
     ellipse at center,
-    rgba(213, 141, 164, 0.18) 0%,
-    rgba(5, 2, 8, 0.50) 45%,
+    rgba(246, 184, 202, 0.22) 0%,
+    rgba(24, 10, 24, 0.44) 45%,
     transparent 76%
   );
 }

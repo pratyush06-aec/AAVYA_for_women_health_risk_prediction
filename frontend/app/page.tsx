@@ -28,8 +28,8 @@ export default function HomePage() {
         ]}
       />
 
-      {/* Unified Closing Band: FAQ & Footer rendered as one section without card-deck layer styling */}
-      <div className="relative z-10 bg-transparent">
+      {/* Unified Closing Band: FAQ & Footer attached cleanly as one unlayered section */}
+      <div className="relative z-10 bg-[var(--blush-canvas)] border-t border-[var(--border)] shadow-[0_-18px_40px_rgba(130,72,80,0.08)]">
         <FaqSection />
         <AavyaFooter />
       </div>

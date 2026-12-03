@@ -5,21 +5,21 @@
 .aavya-footer {
   position: relative;
   overflow: hidden;
-  padding: 64px clamp(20px, 4vw, 48px) 0;
+  padding: 36px clamp(20px, 4vw, 48px) 0;
   background: var(--footer-bg);
   color: var(--footer-text);
   isolation: isolate;
   transition: background 300ms ease, color 300ms ease;
   width: 100%;
 
-  --footer-bg: #F3CBC1;
-  --footer-surface: #F8D8CE;
-  --footer-text: #352326;
-  --footer-muted: #79585A;
-  --footer-accent: #BD737D;
-  --footer-art: rgba(189, 115, 125, 0.62);
-  --footer-wordmark: rgba(189, 115, 125, 0.15);
-  --footer-border: rgba(189, 115, 125, 0.2);
+  --footer-bg: #ECB5AF;
+  --footer-surface: #F6CBC3;
+  --footer-text: #2A171B;
+  --footer-muted: #643F44;
+  --footer-accent: #A84655;
+  --footer-art: rgba(168, 70, 85, 0.72);
+  --footer-wordmark: rgba(168, 70, 85, 0.20);
+  --footer-border: rgba(168, 70, 85, 0.28);
 }
 
 .aavya-footer-inner {
@@ -34,14 +34,14 @@
    ========================================== */
 
 [data-theme="light"] .aavya-footer {
-  --footer-bg: #F3CBC1;
-  --footer-surface: #F8D8CE;
-  --footer-text: #352326;
-  --footer-muted: #79585A;
-  --footer-accent: #BD737D;
-  --footer-art: rgba(189, 115, 125, 0.62);
-  --footer-wordmark: rgba(189, 115, 125, 0.15);
-  --footer-border: rgba(189, 115, 125, 0.2);
+  --footer-bg: #ECB5AF;
+  --footer-surface: #F6CBC3;
+  --footer-text: #2A171B;
+  --footer-muted: #643F44;
+  --footer-accent: #A84655;
+  --footer-art: rgba(168, 70, 85, 0.72);
+  --footer-wordmark: rgba(168, 70, 85, 0.20);
+  --footer-border: rgba(168, 70, 85, 0.28);
 }
 
 /* ==========================================
@@ -49,14 +49,14 @@
    ========================================== */
 
 [data-theme="dark"] .aavya-footer {
-  --footer-bg: #261D2C;
-  --footer-surface: #3E2F47;
-  --footer-text: #FAF0F3;
-  --footer-muted: #CBB6C8;
-  --footer-accent: #EBB3C2;
-  --footer-art: rgba(235, 179, 194, 0.34);
-  --footer-wordmark: rgba(235, 179, 194, 0.12);
-  --footer-border: rgba(248, 222, 232, 0.20);
+  --footer-bg: #4B3447;
+  --footer-surface: #664860;
+  --footer-text: #FFF8FA;
+  --footer-muted: #E5C8D6;
+  --footer-accent: #F6B8CA;
+  --footer-art: rgba(246, 184, 202, 0.36);
+  --footer-wordmark: rgba(246, 184, 202, 0.14);
+  --footer-border: rgba(255, 226, 236, 0.24);
 }
 
 /* ==========================================
@@ -104,13 +104,13 @@
   height: 48px;
   padding: 0 16px;
   border: 1px solid var(--footer-border);
-  border-radius: 10px;
+  border-radius: 14px;
   outline: none;
   background: var(--footer-surface);
   color: var(--footer-text);
   box-shadow:
-    inset 3px 3px 7px rgba(120, 70, 90, 0.07),
-    inset -3px -3px 7px rgba(255, 255, 255, 0.3);
+    inset 4px 4px 10px rgba(174, 96, 106, 0.16),
+    inset -3px -3px 8px rgba(255, 250, 246, 0.82);
   font: inherit;
 }
 
@@ -125,56 +125,58 @@
 
 .aavya-newsletter-form button {
   height: 48px;
-  border: none;
-  border-radius: 10px;
+  border: 1px solid rgba(255, 238, 232, 0.52);
+  border-radius: 14px;
   padding: 0 18px;
   background: linear-gradient(
     145deg,
-    #D99AAE,
-    #BD737D
+    #D95E6E 0%,
+    #9E3849 100%
   );
-  color: #FFF7F2;
+  color: #FFF8F4;
   font-weight: 700;
   letter-spacing: 0.5px;
   cursor: pointer;
   box-shadow:
-    5px 5px 12px rgba(164, 91, 102, 0.18),
-    -4px -4px 10px rgba(255, 235, 226, 0.35);
-  transition: transform 250ms ease;
+    0 8px 20px rgba(148, 48, 64, 0.36),
+    -4px -4px 12px rgba(255, 242, 236, 0.65),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.68),
+    inset 0 -2px 4px rgba(110, 28, 40, 0.28);
+  transition: transform 250ms ease, box-shadow 250ms ease;
 }
 
 [data-theme="dark"] .aavya-newsletter-form input {
-  background: #281E2F;
-  border-color: rgba(248, 222, 232, 0.20);
-  color: #FAF0F3;
+  background: #3B2738;
+  border-color: rgba(255, 226, 236, 0.24);
+  color: #FFF8FA;
   box-shadow:
-    inset 3px 3px 8px rgba(10, 5, 16, 0.48),
-    inset -2px -2px 6px rgba(155, 110, 140, 0.14),
-    0 1px 1px rgba(248, 222, 232, 0.06);
+    inset 3px 3px 8px rgba(24, 10, 24, 0.44),
+    inset -2px -2px 6px rgba(190, 134, 166, 0.16),
+    0 1px 1px rgba(255, 228, 238, 0.08);
 }
 
 [data-theme="dark"] .aavya-newsletter-form input:focus {
-  border-color: #E49FB5;
+  border-color: #F6B8CA;
   box-shadow:
-    inset 3px 3px 8px rgba(10, 5, 16, 0.55),
-    inset -2px -2px 6px rgba(155, 110, 140, 0.20),
-    0 0 0 2px rgba(228, 159, 181, 0.24);
+    inset 3px 3px 8px rgba(24, 10, 24, 0.50),
+    inset -2px -2px 6px rgba(190, 134, 166, 0.22),
+    0 0 0 2px rgba(246, 184, 202, 0.28);
 }
 
 [data-theme="dark"] .aavya-newsletter-form button {
   background: linear-gradient(
     145deg,
-    #DF92A8 0%,
-    #BD637D 100%
+    #D96E8D 0%,
+    #AC4665 100%
   );
   color: #FFF9F6;
-  border: 1px solid rgba(255, 234, 240, 0.48);
+  border: 1px solid rgba(255, 234, 240, 0.50);
   box-shadow:
-    0 8px 20px rgba(10, 5, 16, 0.45),
-    0 3px 8px rgba(189, 99, 125, 0.30),
-    -4px -4px 14px rgba(180, 128, 162, 0.20),
-    inset 0 1.5px 2px rgba(255, 255, 255, 0.55),
-    inset 0 -2px 4px rgba(90, 25, 45, 0.35);
+    0 8px 20px rgba(24, 10, 24, 0.40),
+    0 3px 8px rgba(172, 70, 101, 0.34),
+    -4px -4px 14px rgba(215, 155, 185, 0.20),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.58),
+    inset 0 -2px 4px rgba(90, 25, 45, 0.32);
 }
 
 .aavya-newsletter-form button:hover {
@@ -269,7 +271,7 @@
   pointer-events: none;
   user-select: none;
 
-  --hand-ink: rgba(189, 115, 125, 0.62);
+  --hand-ink: rgba(168, 70, 85, 0.74);
 }
 
 /* Individual ASCII characters matching reference image */
@@ -288,7 +290,7 @@
    ========================================= */
 
 [data-theme="light"] .aavya-hands {
-  --hand-ink: rgba(189, 115, 125, 0.62);
+  --hand-ink: rgba(168, 70, 85, 0.74);
 }
 
 /* =========================================
@@ -296,7 +298,7 @@
    ========================================= */
 
 [data-theme="dark"] .aavya-hands {
-  --hand-ink: rgba(230, 169, 184, 0.28);
+  --hand-ink: rgba(246, 184, 202, 0.32);
 }
 
 /* =========================================
