@@ -1,0 +1,198 @@
+.assessment-laptop-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-top: 28px;
+}
+
+.assessment-elevated-layer {
+  position: absolute;
+  left: 50%;
+  border-radius: 22px 22px 0 0;
+  border: 1px solid rgba(189, 115, 125, 0.28);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 232, 223, 0.52) 0%,
+    rgba(245, 206, 195, 0.22) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 -10px 28px rgba(164, 91, 102, 0.12);
+  pointer-events: none;
+}
+
+.assessment-elevated-layer--back {
+  top: 0;
+  width: 82%;
+  height: 76px;
+  transform: translateX(-50%);
+  opacity: 0.72;
+}
+
+.assessment-elevated-layer--mid {
+  top: 14px;
+  width: 90%;
+  height: 76px;
+  transform: translateX(-50%);
+  opacity: 0.88;
+}
+
+[data-theme="dark"] .assessment-elevated-layer {
+  border-color: rgba(244, 215, 225, 0.22);
+  background: linear-gradient(
+    180deg,
+    rgba(63, 45, 64, 0.56) 0%,
+    rgba(34, 24, 37, 0.24) 100%
+  );
+  box-shadow: 0 -12px 32px rgba(5, 2, 8, 0.48);
+}
+
+/* Brushed metallic lid housing */
+.assessment-laptop-lid {
+  position: relative;
+  z-index: 2;
+  width: 94%;
+  margin: 0 auto;
+  border-radius: 24px 24px 6px 6px;
+  padding: 3px 3px 0;
+  background: linear-gradient(145deg, #e7eaef 0%, #c1c7d1 45%, #9ca3af 100%);
+  box-shadow:
+    0 24px 56px rgba(110, 62, 70, 0.22),
+    0 4px 12px rgba(53, 35, 38, 0.12);
+}
+
+[data-theme="dark"] .assessment-laptop-lid {
+  background: linear-gradient(145deg, #645568 0%, #3d3142 48%, #251c29 100%);
+  box-shadow:
+    0 28px 64px rgba(4, 2, 7, 0.72),
+    inset 0 1px 1px rgba(244, 215, 225, 0.28);
+}
+
+.assessment-laptop-bezel {
+  border-radius: 21px 21px 4px 4px;
+  background: #23181d;
+  padding: 10px 10px 12px;
+}
+
+[data-theme="dark"] .assessment-laptop-bezel {
+  background: #140e16;
+}
+
+.assessment-laptop-screen {
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 18% 12%, rgba(255, 232, 223, 0.55), transparent 52%),
+    var(--surface-secondary);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+[data-theme="dark"] .assessment-laptop-screen {
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(155, 92, 128, 0.14), transparent 50%),
+    linear-gradient(160deg, #1b1320 0%, #241928 100%);
+  border-color: rgba(244, 215, 225, 0.14);
+}
+
+/* Brushed metallic lower deck & hinge */
+.assessment-laptop-base {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  margin: 0 auto;
+  height: 22px;
+  border-radius: 4px 4px 18px 18px;
+  background: linear-gradient(180deg, #d8dde4 0%, #b7bec9 55%, #8a929e 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.7),
+    0 16px 32px rgba(110, 62, 70, 0.24);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+[data-theme="dark"] .assessment-laptop-base {
+  background: linear-gradient(180deg, #5c4e61 0%, #3a2f40 58%, #221927 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(244, 215, 225, 0.28),
+    0 18px 36px rgba(4, 2, 7, 0.75);
+}
+
+.assessment-laptop-notch {
+  width: 112px;
+  height: 6px;
+  border-radius: 0 0 8px 8px;
+  background: rgba(53, 35, 38, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+[data-theme="dark"] .assessment-laptop-notch {
+  background: rgba(12, 7, 16, 0.55);
+  border-bottom-color: rgba(244, 215, 225, 0.14);
+}
+
+/* Subtle reflective surface beneath the laptop */
+.assessment-laptop-reflection {
+  width: 88%;
+  height: 18px;
+  margin: 2px auto 0;
+  border-radius: 999px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(164, 91, 102, 0.22) 0%,
+    transparent 72%
+  );
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+[data-theme="dark"] .assessment-laptop-reflection {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(213, 141, 164, 0.18) 0%,
+    rgba(5, 2, 8, 0.55) 45%,
+    transparent 75%
+  );
+}
+
+@media (max-width: 640px) {
+  .assessment-laptop-stage {
+    padding-top: 16px;
+  }
+
+  .assessment-elevated-layer--back {
+    width: 88%;
+    height: 44px;
+  }
+
+  .assessment-elevated-layer--mid {
+    top: 8px;
+    width: 94%;
+    height: 44px;
+  }
+
+  .assessment-laptop-lid {
+    width: 100%;
+    border-radius: 18px 18px 4px 4px;
+  }
+
+  .assessment-laptop-bezel {
+    border-radius: 15px 15px 4px 4px;
+    padding: 6px 6px 8px;
+  }
+
+  .assessment-laptop-screen {
+    border-radius: 10px;
+  }
+
+  .assessment-laptop-base {
+    height: 15px;
+    border-radius: 3px 3px 12px 12px;
+  }
+
+  .assessment-laptop-notch {
+    width: 72px;
+    height: 4px;
+  }
+}
