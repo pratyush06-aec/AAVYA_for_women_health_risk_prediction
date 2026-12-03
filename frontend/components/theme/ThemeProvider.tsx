@@ -120,16 +120,16 @@ export function getClerkAppearance(resolvedTheme: "light" | "dark", includeAvata
   return {
     variables: isDark
       ? {
-          colorPrimary: "#D58DA4",
-          colorPrimaryForeground: "#FFF8F4",
-          colorBackground: "#251A28",
-          colorForeground: "#F4E7EA",
-          colorMutedForeground: "#C5ACBA",
-          colorNeutral: "#F4E7EA",
-          colorMuted: "#2E2130",
-          colorInput: "#1C1320",
-          colorInputForeground: "#F4E7EA",
-          colorBorder: "rgba(244, 215, 225, 0.16)",
+          colorPrimary: "#E49FB5",
+          colorPrimaryForeground: "#FFF9F6",
+          colorBackground: "#35283D",
+          colorForeground: "#FAF0F3",
+          colorMutedForeground: "#DFCCD9",
+          colorNeutral: "#FAF0F3",
+          colorMuted: "#3E2F47",
+          colorInput: "#281E2F",
+          colorInputForeground: "#FAF0F3",
+          colorBorder: "rgba(248, 222, 232, 0.20)",
           borderRadius: "20px",
         }
       : {

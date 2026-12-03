@@ -226,7 +226,7 @@ export function ChatbotDrawer() {
                           <span className="text-[10px] text-[var(--deep-rose)] block uppercase tracking-wider">
                             PCOS Risk Index
                           </span>
-                          <span className="font-display font-bold text-base text-rose-900 tabular-nums">
+                          <span className="font-display font-bold text-base text-[var(--foreground)] tabular-nums">
                             {m.riskPercentage}%
                           </span>
                         </div>

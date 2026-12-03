@@ -21,13 +21,13 @@
 [data-theme="dark"] .aavya-monitor-frame {
   background: linear-gradient(
     145deg,
-    rgba(104, 89, 109, 0.72) 0%,
-    rgba(61, 49, 66, 0.55) 50%,
-    rgba(36, 27, 40, 0.45) 100%
+    rgba(116, 99, 124, 0.76) 0%,
+    rgba(77, 62, 84, 0.60) 50%,
+    rgba(52, 41, 59, 0.50) 100%
   );
   box-shadow:
-    0 28px 64px rgba(4, 2, 7, 0.58),
-    inset 0 1px 1px rgba(244, 215, 225, 0.24);
+    0 28px 64px rgba(10, 5, 16, 0.48),
+    inset 0 1px 1px rgba(248, 222, 232, 0.26);
 }
 
 /* Slim inner display bezel */
@@ -40,7 +40,7 @@
 }
 
 [data-theme="dark"] .aavya-monitor-bezel {
-  background: rgba(20, 14, 22, 0.82);
+  background: rgba(30, 22, 34, 0.80);
 }
 
 /* Translucent glass screen viewport */
@@ -59,13 +59,13 @@
 }
 
 [data-theme="dark"] .aavya-monitor-screen {
-  border-color: rgba(244, 215, 225, 0.16);
+  border-color: rgba(248, 222, 232, 0.20);
   background: linear-gradient(
     155deg,
-    rgba(42, 30, 46, 0.58) 0%,
-    rgba(27, 19, 31, 0.48) 100%
+    rgba(62, 47, 71, 0.62) 0%,
+    rgba(42, 31, 49, 0.52) 100%
   );
-  box-shadow: inset 0 1px 1px rgba(244, 215, 225, 0.14);
+  box-shadow: inset 0 1px 1px rgba(248, 222, 232, 0.16);
 }
 
 /* Translucent pillar tiles inside the monitor screen */
@@ -81,11 +81,11 @@
 }
 
 [data-theme="dark"] .aavya-monitor-pillar {
-  border-color: rgba(244, 215, 225, 0.13);
-  background: rgba(26, 18, 30, 0.52);
+  border-color: rgba(248, 222, 232, 0.16);
+  background: rgba(39, 29, 46, 0.56);
   box-shadow:
-    inset 3px 3px 8px rgba(5, 2, 8, 0.52),
-    inset -2px -2px 6px rgba(135, 90, 120, 0.10);
+    inset 3px 3px 8px rgba(10, 5, 16, 0.40),
+    inset -2px -2px 6px rgba(155, 110, 140, 0.12);
 }
 
 /* Brushed metallic stand neck & base */
@@ -112,11 +112,11 @@
 [data-theme="dark"] .aavya-monitor-neck {
   background: linear-gradient(
     180deg,
-    rgba(48, 38, 52, 0.88) 0%,
-    rgba(78, 65, 84, 0.82) 100%
+    rgba(64, 51, 70, 0.88) 0%,
+    rgba(96, 80, 104, 0.84) 100%
   );
-  border-color: rgba(244, 215, 225, 0.14);
-  box-shadow: inset 0 4px 8px rgba(4, 2, 7, 0.6);
+  border-color: rgba(248, 222, 232, 0.18);
+  box-shadow: inset 0 4px 8px rgba(10, 5, 16, 0.45);
 }
 
 .aavya-monitor-foot {
@@ -135,11 +135,11 @@
 [data-theme="dark"] .aavya-monitor-foot {
   background: linear-gradient(
     180deg,
-    rgba(92, 78, 98, 0.85) 0%,
-    rgba(42, 32, 46, 0.78) 100%
+    rgba(110, 94, 118, 0.86) 0%,
+    rgba(58, 46, 65, 0.80) 100%
   );
-  border-color: rgba(244, 215, 225, 0.2);
-  box-shadow: 0 12px 26px rgba(4, 2, 7, 0.65);
+  border-color: rgba(248, 222, 232, 0.22);
+  box-shadow: 0 12px 26px rgba(10, 5, 16, 0.48);
 }
 
 .aavya-monitor-shadow {

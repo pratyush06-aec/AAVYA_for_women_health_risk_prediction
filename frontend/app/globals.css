@@ -471,98 +471,98 @@ textarea:focus {
    ========================================== */
 
 [data-theme="dark"] {
-  /* PRIMARY PALETTE */
-  --blush-canvas: #17111C;
-  --dusty-rose: #C98298;
-  --soft-peach: #302331;
-  --pastel-pink: #E6A9B8;
-  --warm-cream: #E8C9CB;
-  --coral-accent: #D58DA4;
-  --deep-rose: #C98298;
-  --dark-text: #F4E7EA;
+  /* PRIMARY PALETTE (Soft Twilight Plum Claymorphism) */
+  --blush-canvas: #261D2C;
+  --dusty-rose: #D592A8;
+  --soft-peach: #3E2F47;
+  --pastel-pink: #EBB3C2;
+  --warm-cream: #F0D5D8;
+  --coral-accent: #E49FB5;
+  --deep-rose: #D592A8;
+  --dark-text: #FAF0F3;
 
   /* SURFACES */
-  --surface-primary: #221825;
-  --surface-secondary: #2E2130;
-  --surface-highlight: #3F2D40;
-  --surface-pressed: #1A121E;
+  --surface-primary: #32263A;
+  --surface-secondary: #3E2F47;
+  --surface-highlight: #4F3C5A;
+  --surface-pressed: #241B2A;
 
   /* TYPOGRAPHY */
-  --text-primary: #F4E7EA;
-  --text-secondary: #C5ACBA;
-  --text-muted: #A994A8;
-  --text-light: #FFF4F5;
+  --text-primary: #FAF0F3;
+  --text-secondary: #DFCCD9;
+  --text-muted: #CBB6C8;
+  --text-light: #FFF7F9;
 
   /* CLAYMORPHIC SHADOWS - TACTILE 3D DEPTH */
   --shadow-clay:
-    10px 14px 28px rgba(5, 2, 8, 0.62),
-    0 4px 10px rgba(5, 2, 8, 0.38),
-    -6px -6px 20px rgba(145, 95, 125, 0.16),
-    inset 1px 1px 2px rgba(244, 215, 225, 0.20),
-    inset -2px -2px 6px rgba(10, 5, 14, 0.55);
+    10px 14px 28px rgba(10, 5, 16, 0.46),
+    0 4px 10px rgba(10, 5, 16, 0.28),
+    -6px -6px 20px rgba(165, 118, 148, 0.16),
+    inset 1px 1px 2px rgba(248, 222, 232, 0.22),
+    inset -2px -2px 6px rgba(14, 8, 20, 0.42);
 
   --shadow-clay-hover:
-    14px 20px 36px rgba(5, 2, 8, 0.72),
-    0 6px 14px rgba(5, 2, 8, 0.44),
-    -8px -8px 26px rgba(160, 105, 138, 0.22),
-    inset 1.5px 1.5px 3px rgba(244, 215, 225, 0.28),
-    inset -2px -2px 8px rgba(10, 5, 14, 0.60);
+    14px 20px 36px rgba(10, 5, 16, 0.56),
+    0 6px 14px rgba(10, 5, 16, 0.34),
+    -8px -8px 26px rgba(180, 128, 162, 0.22),
+    inset 1.5px 1.5px 3px rgba(248, 222, 232, 0.30),
+    inset -2px -2px 8px rgba(14, 8, 20, 0.48);
 
   --shadow-clay-inset:
-    inset 4px 4px 10px rgba(5, 2, 8, 0.70),
-    inset -3px -3px 8px rgba(135, 90, 120, 0.15),
-    0 1px 1.5px rgba(244, 215, 225, 0.05);
+    inset 4px 4px 10px rgba(10, 5, 16, 0.50),
+    inset -3px -3px 8px rgba(155, 110, 140, 0.16),
+    0 1px 1.5px rgba(248, 222, 232, 0.08);
 
   --shadow-floating:
-    0 24px 50px rgba(4, 2, 7, 0.65),
-    0 6px 18px rgba(4, 2, 7, 0.35);
+    0 24px 50px rgba(8, 4, 14, 0.50),
+    0 6px 18px rgba(8, 4, 14, 0.28);
 
   --shadow-soft:
-    0 8px 24px rgba(5, 2, 8, 0.40),
-    -3px -3px 12px rgba(135, 90, 120, 0.10),
-    inset 1px 1px 1.5px rgba(244, 215, 225, 0.12);
+    0 8px 24px rgba(10, 5, 16, 0.32),
+    -3px -3px 12px rgba(155, 110, 140, 0.12),
+    inset 1px 1px 1.5px rgba(248, 222, 232, 0.14);
 
   /* BORDERS */
-  --border-color: rgba(244, 215, 225, 0.16);
+  --border-color: rgba(248, 222, 232, 0.20);
 
   /* GRADIENTS */
   --gradient-primary: linear-gradient(
     145deg,
-    #322334,
-    #211824
+    #403149,
+    #312539
   );
 
   --gradient-accent: linear-gradient(
     145deg,
-    #D9889F,
-    #B25772
+    #DF92A8,
+    #BD637D
   );
 
   --gradient-background: linear-gradient(
     135deg,
-    #17111C,
-    #211824,
-    #1B1420
+    #251C2B,
+    #302438,
+    #291F30
   );
 
   /* SEMANTIC COMPATIBILITY MAPPINGS FOR DARK MODE */
   --background: var(--blush-canvas);
   --foreground: var(--text-primary);
-  --card: #251A28;
+  --card: #35283D;
   --card-foreground: var(--text-primary);
-  --primary: #D58DA4;
-  --primary-foreground: #FFF8F4;
+  --primary: #E49FB5;
+  --primary-foreground: #FFF9F6;
   --secondary: var(--surface-secondary);
   --secondary-foreground: var(--text-secondary);
-  --leaf: #6BA87B;
-  --leaf-foreground: #0D1C12;
+  --leaf: #84C495;
+  --leaf-foreground: #122418;
   --coral: var(--coral-accent);
-  --coral-foreground: #FFF8F4;
-  --gold: #DDB088;
-  --gold-foreground: #221825;
+  --coral-foreground: #FFF9F6;
+  --gold: #E8BE96;
+  --gold-foreground: #261D2C;
   --muted: var(--surface-secondary);
   --muted-foreground: var(--text-muted);
-  --border: rgba(244, 215, 225, 0.16);
+  --border: rgba(248, 222, 232, 0.20);
 }
 
 /* ==========================================
@@ -573,19 +573,19 @@ textarea:focus {
   background:
     radial-gradient(
       ellipse at 20% 12%,
-      rgba(155, 92, 128, 0.15) 0%,
-      transparent 50%
+      rgba(185, 118, 152, 0.18) 0%,
+      transparent 52%
     ),
     radial-gradient(
       ellipse at 85% 80%,
-      rgba(120, 70, 105, 0.10) 0%,
+      rgba(150, 96, 134, 0.14) 0%,
       transparent 55%
     ),
     linear-gradient(
       135deg,
-      #17111C 0%,
-      #201724 50%,
-      #1A121E 100%
+      #251C2B 0%,
+      #302438 50%,
+      #291F30 100%
     );
   background-attachment: fixed;
   color: var(--text-primary);
@@ -594,13 +594,13 @@ textarea:focus {
 [data-theme="dark"] .app-canvas {
   background: linear-gradient(
     145deg,
-    #231926 0%,
-    #1B1320 100%
+    #34283C 0%,
+    #291F30 100%
   ) !important;
-  border: 1px solid rgba(244, 215, 225, 0.12) !important;
+  border: 1px solid rgba(248, 222, 232, 0.16) !important;
   box-shadow:
-    0 24px 60px rgba(4, 2, 6, 0.65),
-    inset 1px 1px 2px rgba(244, 215, 225, 0.14) !important;
+    0 24px 60px rgba(8, 4, 14, 0.50),
+    inset 1px 1px 2px rgba(248, 222, 232, 0.16) !important;
 }
 
 /* ==========================================
@@ -610,49 +610,49 @@ textarea:focus {
 [data-theme="dark"] .clay-card {
   background: linear-gradient(
     145deg,
-    #322334 0%,
-    #231926 100%
+    #403149 0%,
+    #312539 100%
   ) !important;
-  border: 1px solid rgba(244, 215, 225, 0.16) !important;
+  border: 1px solid rgba(248, 222, 232, 0.20) !important;
   box-shadow:
-    10px 14px 28px rgba(5, 2, 8, 0.62),
-    0 4px 10px rgba(5, 2, 8, 0.38),
-    -6px -6px 20px rgba(145, 95, 125, 0.16),
-    inset 1px 1px 2px rgba(244, 215, 225, 0.20),
-    inset -2px -2px 6px rgba(10, 5, 14, 0.55) !important;
+    10px 14px 28px rgba(10, 5, 16, 0.46),
+    0 4px 10px rgba(10, 5, 16, 0.28),
+    -6px -6px 20px rgba(165, 118, 148, 0.16),
+    inset 1px 1px 2px rgba(248, 222, 232, 0.22),
+    inset -2px -2px 6px rgba(14, 8, 20, 0.42) !important;
 }
 
 [data-theme="dark"] .clay-card:hover {
   transform: translateY(-4px);
   box-shadow:
-    14px 20px 36px rgba(5, 2, 8, 0.72),
-    0 6px 14px rgba(5, 2, 8, 0.44),
-    -8px -8px 26px rgba(160, 105, 138, 0.22),
-    inset 1.5px 1.5px 3px rgba(244, 215, 225, 0.28),
-    inset -2px -2px 8px rgba(10, 5, 14, 0.60) !important;
+    14px 20px 36px rgba(10, 5, 16, 0.56),
+    0 6px 14px rgba(10, 5, 16, 0.34),
+    -8px -8px 26px rgba(180, 128, 162, 0.22),
+    inset 1.5px 1.5px 3px rgba(248, 222, 232, 0.30),
+    inset -2px -2px 8px rgba(14, 8, 20, 0.48) !important;
 }
 
 [data-theme="dark"] .clay-card-flat {
   background: linear-gradient(
     145deg,
-    #291E2C 0%,
-    #1F1623 100%
+    #392B42 0%,
+    #2D2234 100%
   ) !important;
-  border: 1px solid rgba(244, 215, 225, 0.14) !important;
+  border: 1px solid rgba(248, 222, 232, 0.18) !important;
   box-shadow:
-    0 8px 24px rgba(5, 2, 8, 0.40),
-    -3px -3px 12px rgba(135, 90, 120, 0.10),
-    inset 1px 1px 1.5px rgba(244, 215, 225, 0.12) !important;
+    0 8px 24px rgba(10, 5, 16, 0.32),
+    -3px -3px 12px rgba(155, 110, 140, 0.12),
+    inset 1px 1px 1.5px rgba(248, 222, 232, 0.14) !important;
 }
 
 [data-theme="dark"] .clay-card-inset,
 [data-theme="dark"] .clay-inset-well {
-  background: #1A121E !important;
-  border: 1px solid rgba(244, 215, 225, 0.10) !important;
+  background: #291F30 !important;
+  border: 1px solid rgba(248, 222, 232, 0.14) !important;
   box-shadow:
-    inset 4px 4px 10px rgba(5, 2, 8, 0.70),
-    inset -3px -3px 8px rgba(135, 90, 120, 0.15),
-    0 1px 1.5px rgba(244, 215, 225, 0.05) !important;
+    inset 4px 4px 10px rgba(10, 5, 16, 0.50),
+    inset -3px -3px 8px rgba(155, 110, 140, 0.16),
+    0 1px 1.5px rgba(248, 222, 232, 0.08) !important;
 }
 
 /* ==========================================
@@ -668,30 +668,30 @@ textarea:focus {
 [data-theme="dark"] input[type="search"],
 [data-theme="dark"] select,
 [data-theme="dark"] textarea {
-  background: #1C1320 !important;
-  color: #F4E7EA !important;
-  border: 1px solid rgba(244, 215, 225, 0.15) !important;
+  background: #281E2F !important;
+  color: #FAF0F3 !important;
+  border: 1px solid rgba(248, 222, 232, 0.20) !important;
   box-shadow:
-    inset 3px 3px 8px rgba(5, 2, 8, 0.65),
-    inset -2px -2px 6px rgba(135, 90, 120, 0.14),
-    0 1px 1px rgba(244, 215, 225, 0.04) !important;
+    inset 3px 3px 8px rgba(10, 5, 16, 0.48),
+    inset -2px -2px 6px rgba(155, 110, 140, 0.14),
+    0 1px 1px rgba(248, 222, 232, 0.06) !important;
 }
 
 [data-theme="dark"] .clay-input::placeholder,
 [data-theme="dark"] input::placeholder,
 [data-theme="dark"] textarea::placeholder {
-  color: #A994A8 !important;
+  color: #CBB6C8 !important;
 }
 
 [data-theme="dark"] .clay-input:focus,
 [data-theme="dark"] input:focus,
 [data-theme="dark"] select:focus,
 [data-theme="dark"] textarea:focus {
-  border-color: #D58DA4 !important;
+  border-color: #E49FB5 !important;
   box-shadow:
-    inset 3px 3px 8px rgba(5, 2, 8, 0.75),
-    inset -2px -2px 6px rgba(135, 90, 120, 0.18),
-    0 0 0 3px rgba(213, 141, 164, 0.22) !important;
+    inset 3px 3px 8px rgba(10, 5, 16, 0.55),
+    inset -2px -2px 6px rgba(155, 110, 140, 0.20),
+    0 0 0 3px rgba(228, 159, 181, 0.24) !important;
 }
 
 /* ==========================================
@@ -702,17 +702,17 @@ textarea:focus {
 [data-theme="dark"] .clay-button-secondary {
   background: linear-gradient(
     145deg,
-    #3A293B 0%,
-    #2A1D2B 100%
+    #4B3954 0%,
+    #392A41 100%
   ) !important;
-  color: #F4E7EA !important;
-  border: 1px solid rgba(244, 215, 225, 0.22) !important;
+  color: #FAF0F3 !important;
+  border: 1px solid rgba(248, 222, 232, 0.24) !important;
   box-shadow:
-    0 8px 20px rgba(5, 2, 8, 0.55),
-    0 3px 8px rgba(5, 2, 8, 0.35),
-    -4px -4px 14px rgba(140, 95, 125, 0.18),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.28),
-    inset 0 -2px 4px rgba(10, 5, 14, 0.50) !important;
+    0 8px 20px rgba(10, 5, 16, 0.42),
+    0 3px 8px rgba(10, 5, 16, 0.26),
+    -4px -4px 14px rgba(165, 118, 148, 0.18),
+    inset 0 1.5px 2px rgba(248, 222, 232, 0.30),
+    inset 0 -2px 4px rgba(14, 8, 20, 0.38) !important;
 }
 
 [data-theme="dark"] .clay-button:hover,
@@ -720,58 +720,58 @@ textarea:focus {
   transform: translateY(-2px);
   background: linear-gradient(
     145deg,
-    #423043 0%,
-    #302131 100%
+    #55415F 0%,
+    #42314B 100%
   ) !important;
   box-shadow:
-    0 12px 26px rgba(5, 2, 8, 0.65),
-    0 5px 12px rgba(5, 2, 8, 0.40),
-    -5px -5px 18px rgba(155, 105, 138, 0.24),
-    inset 0 1.5px 2.5px rgba(244, 215, 225, 0.35),
-    inset 0 -2px 4px rgba(10, 5, 14, 0.55) !important;
+    0 12px 26px rgba(10, 5, 16, 0.50),
+    0 5px 12px rgba(10, 5, 16, 0.30),
+    -5px -5px 18px rgba(180, 128, 162, 0.24),
+    inset 0 1.5px 2.5px rgba(248, 222, 232, 0.36),
+    inset 0 -2px 4px rgba(14, 8, 20, 0.42) !important;
 }
 
 [data-theme="dark"] .clay-button:active,
 [data-theme="dark"] .clay-button-secondary:active {
   transform: scale(0.97);
   box-shadow:
-    inset 4px 4px 10px rgba(5, 2, 8, 0.70),
-    inset -3px -3px 8px rgba(135, 90, 120, 0.20),
-    0 1px 2px rgba(5, 2, 8, 0.30) !important;
+    inset 4px 4px 10px rgba(10, 5, 16, 0.55),
+    inset -3px -3px 8px rgba(155, 110, 140, 0.20),
+    0 1px 2px rgba(10, 5, 16, 0.25) !important;
 }
 
 [data-theme="dark"] .clay-button-primary {
   background: linear-gradient(
     145deg,
-    #D9889F 0%,
-    #B25772 100%
+    #DF92A8 0%,
+    #BD637D 100%
   ) !important;
-  color: #FFF8F4 !important;
-  border: 1px solid rgba(255, 230, 238, 0.45) !important;
+  color: #FFF9F6 !important;
+  border: 1px solid rgba(255, 234, 240, 0.48) !important;
   box-shadow:
-    0 10px 24px rgba(5, 2, 8, 0.60),
-    0 4px 10px rgba(178, 87, 114, 0.30),
-    -4px -4px 14px rgba(160, 105, 138, 0.20),
-    inset 0 1.5px 2.5px rgba(255, 255, 255, 0.60),
-    inset 0 -2.5px 5px rgba(90, 25, 45, 0.40) !important;
+    0 10px 24px rgba(10, 5, 16, 0.45),
+    0 4px 10px rgba(189, 99, 125, 0.30),
+    -4px -4px 14px rgba(180, 128, 162, 0.20),
+    inset 0 1.5px 2.5px rgba(255, 255, 255, 0.62),
+    inset 0 -2.5px 5px rgba(95, 28, 48, 0.36) !important;
 }
 
 [data-theme="dark"] .clay-button-primary:hover {
   transform: translateY(-2px) scale(1.01);
   filter: brightness(1.06);
   box-shadow:
-    0 14px 30px rgba(5, 2, 8, 0.70),
-    0 6px 14px rgba(178, 87, 114, 0.40),
-    -5px -5px 18px rgba(170, 115, 148, 0.26),
-    inset 0 1.5px 3px rgba(255, 255, 255, 0.75),
-    inset 0 -2.5px 5px rgba(90, 25, 45, 0.45) !important;
+    0 14px 30px rgba(10, 5, 16, 0.55),
+    0 6px 14px rgba(189, 99, 125, 0.40),
+    -5px -5px 18px rgba(190, 138, 170, 0.26),
+    inset 0 1.5px 3px rgba(255, 255, 255, 0.76),
+    inset 0 -2.5px 5px rgba(95, 28, 48, 0.40) !important;
 }
 
 [data-theme="dark"] .clay-button-primary:active {
   transform: scale(0.97);
   box-shadow:
-    inset 4px 4px 10px rgba(75, 20, 38, 0.60),
-    inset -3px -3px 8px rgba(255, 200, 215, 0.30) !important;
+    inset 4px 4px 10px rgba(80, 22, 42, 0.52),
+    inset -3px -3px 8px rgba(255, 205, 220, 0.32) !important;
 }
 
 /* ==========================================
@@ -780,24 +780,24 @@ textarea:focus {
 
 [data-theme="dark"] .clay-navbar,
 [data-theme="dark"] header > div {
-  background: rgba(23, 16, 26, 0.22) !important;
+  background: rgba(38, 29, 44, 0.28) !important;
   backdrop-filter: blur(24px) !important;
   -webkit-backdrop-filter: blur(24px) !important;
-  border: 1px solid rgba(244, 215, 225, 0.10) !important;
+  border: 1px solid rgba(248, 222, 232, 0.16) !important;
   box-shadow:
-    0 12px 32px rgba(5, 2, 8, 0.35),
-    -3px -3px 12px rgba(135, 90, 120, 0.05),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.14),
-    inset 0 -2px 4px rgba(10, 5, 14, 0.25) !important;
+    0 12px 32px rgba(10, 5, 16, 0.28),
+    -3px -3px 12px rgba(165, 118, 148, 0.08),
+    inset 0 1.5px 2px rgba(248, 222, 232, 0.18),
+    inset 0 -2px 4px rgba(14, 8, 20, 0.20) !important;
 }
 
 [data-theme="dark"] .clay-nav-link {
-  color: #C5ACBA;
+  color: #DFCCD9;
 }
 
 [data-theme="dark"] .clay-nav-link:hover,
 [data-theme="dark"] .clay-nav-link.active {
-  color: #E6A9B8;
+  color: #EBB3C2;
 }
 
 /* ==========================================
@@ -808,25 +808,25 @@ textarea:focus {
 [data-theme="dark"] .clay-badge {
   background: linear-gradient(
     145deg,
-    #3D2B3E 0%,
-    #2B1D2D 100%
+    #4D3B56 0%,
+    #3B2C43 100%
   ) !important;
-  color: #E6A9B8 !important;
-  border: 1px solid rgba(244, 215, 225, 0.22) !important;
+  color: #F0B9C9 !important;
+  border: 1px solid rgba(248, 222, 232, 0.24) !important;
   box-shadow:
-    0 4px 12px rgba(5, 2, 8, 0.45),
-    -3px -3px 10px rgba(135, 90, 120, 0.15),
-    inset 0 1px 1.5px rgba(244, 215, 225, 0.24),
-    inset 0 -1px 2px rgba(10, 5, 14, 0.45) !important;
+    0 4px 12px rgba(10, 5, 16, 0.36),
+    -3px -3px 10px rgba(155, 110, 140, 0.16),
+    inset 0 1px 1.5px rgba(248, 222, 232, 0.26),
+    inset 0 -1px 2px rgba(14, 8, 20, 0.36) !important;
 }
 
 [data-theme="dark"] .clay-chip:hover,
 [data-theme="dark"] .clay-badge:hover {
   transform: translateY(-1px);
   box-shadow:
-    0 6px 16px rgba(5, 2, 8, 0.55),
-    -4px -4px 12px rgba(150, 100, 132, 0.20),
-    inset 0 1px 1.5px rgba(244, 215, 225, 0.30) !important;
+    0 6px 16px rgba(10, 5, 16, 0.44),
+    -4px -4px 12px rgba(170, 120, 152, 0.22),
+    inset 0 1px 1.5px rgba(248, 222, 232, 0.32) !important;
 }
 
 /* ==========================================
@@ -836,21 +836,21 @@ textarea:focus {
 [data-theme="dark"] .clay-orb {
   background: linear-gradient(
     145deg,
-    #D9889F 0%,
-    #8F4360 100%
+    #DF92A8 0%,
+    #9C4E6B 100%
   ) !important;
   box-shadow:
-    14px 14px 30px rgba(5, 2, 8, 0.60),
-    -8px -8px 24px rgba(160, 105, 138, 0.22),
-    inset 6px 6px 14px rgba(255, 230, 240, 0.35),
-    inset -6px -6px 14px rgba(55, 15, 30, 0.40) !important;
+    14px 14px 30px rgba(10, 5, 16, 0.48),
+    -8px -8px 24px rgba(175, 122, 155, 0.24),
+    inset 6px 6px 14px rgba(255, 234, 242, 0.38),
+    inset -6px -6px 14px rgba(65, 20, 38, 0.34) !important;
 }
 
 [data-theme="dark"] .clay-blob {
   background: linear-gradient(
     145deg,
-    #3B2A3C,
-    #251A27
+    #4B3954,
+    #34273C
   ) !important;
   box-shadow: var(--shadow-floating) !important;
 }
@@ -861,87 +861,87 @@ textarea:focus {
 
 [data-theme="dark"] .cl-card,
 [data-theme="dark"] .cl-modalContent {
-  background: linear-gradient(145deg, #2D2030, #201724) !important;
-  border: 1px solid rgba(244, 215, 225, 0.16) !important;
+  background: linear-gradient(145deg, #3C2E45, #2F2337) !important;
+  border: 1px solid rgba(248, 222, 232, 0.20) !important;
   box-shadow:
-    10px 14px 28px rgba(5, 2, 8, 0.65),
-    0 4px 10px rgba(5, 2, 8, 0.40),
-    -6px -6px 20px rgba(145, 95, 125, 0.16),
-    inset 1px 1px 2px rgba(244, 215, 225, 0.20),
-    inset -2px -2px 6px rgba(10, 5, 14, 0.55) !important;
-  color: #F4E7EA !important;
+    10px 14px 28px rgba(10, 5, 16, 0.50),
+    0 4px 10px rgba(10, 5, 16, 0.30),
+    -6px -6px 20px rgba(165, 118, 148, 0.16),
+    inset 1px 1px 2px rgba(248, 222, 232, 0.22),
+    inset -2px -2px 6px rgba(14, 8, 20, 0.42) !important;
+  color: #FAF0F3 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverCard {
-  background: linear-gradient(145deg, #2E2131, #211824) !important;
-  border: 1px solid rgba(244, 215, 225, 0.18) !important;
+  background: linear-gradient(145deg, #3D2E46, #302438) !important;
+  border: 1px solid rgba(248, 222, 232, 0.22) !important;
   box-shadow:
-    0 16px 36px rgba(5, 2, 8, 0.72),
-    inset 1px 1px 2px rgba(244, 215, 225, 0.22),
-    inset -2px -2px 6px rgba(10, 5, 14, 0.50) !important;
-  color: #F4E7EA !important;
+    0 16px 36px rgba(10, 5, 16, 0.56),
+    inset 1px 1px 2px rgba(248, 222, 232, 0.24),
+    inset -2px -2px 6px rgba(14, 8, 20, 0.40) !important;
+  color: #FAF0F3 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverMain,
 [data-theme="dark"] .cl-userButtonPopoverActions,
 [data-theme="dark"] .cl-userPreview {
   background: transparent !important;
-  color: #F4E7EA !important;
+  color: #FAF0F3 !important;
 }
 
 [data-theme="dark"] .cl-userPreviewMainIdentifier {
-  color: #FFF4F7 !important;
+  color: #FFF7F9 !important;
   font-weight: 600;
 }
 
 [data-theme="dark"] .cl-userPreviewSecondaryIdentifier {
-  color: #C5ACBA !important;
+  color: #DFCCD9 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverActionButton,
 [data-theme="dark"] .cl-userButtonPopoverCustomItemButton {
-  color: #F4E7EA !important;
-  border-color: rgba(244, 215, 225, 0.10) !important;
+  color: #FAF0F3 !important;
+  border-color: rgba(248, 222, 232, 0.14) !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverActionButton:hover,
 [data-theme="dark"] .cl-userButtonPopoverCustomItemButton:hover {
-  background: rgba(213, 141, 164, 0.14) !important;
-  color: #FFF8F4 !important;
+  background: rgba(228, 159, 181, 0.16) !important;
+  color: #FFF9F6 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverActionButtonIconBox,
 [data-theme="dark"] .cl-userButtonPopoverCustomItemButtonIconBox,
 [data-theme="dark"] .cl-userButtonPopoverActionButtonIcon {
-  color: #D58DA4 !important;
+  color: #E49FB5 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverFooter {
-  background: rgba(20, 14, 22, 0.75) !important;
-  border-top: 1px solid rgba(244, 215, 225, 0.12) !important;
-  color: #C5ACBA !important;
+  background: rgba(36, 27, 42, 0.80) !important;
+  border-top: 1px solid rgba(248, 222, 232, 0.16) !important;
+  color: #DFCCD9 !important;
 }
 
 [data-theme="dark"] .cl-userButtonPopoverFooter a,
 [data-theme="dark"] .cl-userButtonPopoverFooter span,
 [data-theme="dark"] .cl-userButtonPopoverFooter p {
-  color: #C5ACBA !important;
+  color: #DFCCD9 !important;
 }
 
 [data-theme="dark"] .cl-formButtonPrimary {
-  background: linear-gradient(145deg, #D9889F, #B25772) !important;
-  color: #FFF8F4 !important;
-  border: 1px solid rgba(255, 230, 238, 0.45) !important;
+  background: linear-gradient(145deg, #DF92A8, #BD637D) !important;
+  color: #FFF9F6 !important;
+  border: 1px solid rgba(255, 234, 240, 0.48) !important;
   box-shadow:
-    0 8px 20px rgba(5, 2, 8, 0.55),
-    inset 0 1.5px 2px rgba(255, 255, 255, 0.55) !important;
+    0 8px 20px rgba(10, 5, 16, 0.42),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.58) !important;
 }
 
 [data-theme="dark"] .cl-formFieldInput {
-  background: #1C1320 !important;
-  color: #F4E7EA !important;
-  border: 1px solid rgba(244, 215, 225, 0.16) !important;
-  box-shadow: inset 3px 3px 7px rgba(5, 2, 8, 0.60) !important;
+  background: #281E2F !important;
+  color: #FAF0F3 !important;
+  border: 1px solid rgba(248, 222, 232, 0.20) !important;
+  box-shadow: inset 3px 3px 7px rgba(10, 5, 16, 0.48) !important;
 }
 
 /* ==========================================

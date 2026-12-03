@@ -34,15 +34,15 @@
 }
 
 [data-theme="dark"] .aavya-screen-slot {
-  border-color: rgba(244, 215, 225, 0.18);
+  border-color: rgba(248, 222, 232, 0.20);
   background: linear-gradient(
     155deg,
-    rgba(42, 30, 46, 0.36) 0%,
-    rgba(27, 19, 31, 0.24) 100%
+    rgba(62, 47, 71, 0.42) 0%,
+    rgba(42, 31, 49, 0.28) 100%
   );
   box-shadow:
-    0 24px 54px rgba(4, 2, 7, 0.44),
-    inset 0 1px 1px rgba(244, 215, 225, 0.16);
+    0 24px 54px rgba(10, 5, 16, 0.36),
+    inset 0 1px 1px rgba(248, 222, 232, 0.18);
 }
 
 .aavya-screen-slot--front {
@@ -152,15 +152,15 @@
 }
 
 [data-theme="dark"] .aavya-screen-panel {
-  border-color: rgba(244, 215, 225, 0.13);
+  border-color: rgba(248, 222, 232, 0.16);
   background: linear-gradient(
     145deg,
-    rgba(41, 30, 44, 0.34) 0%,
-    rgba(31, 22, 35, 0.24) 100%
+    rgba(60, 45, 69, 0.42) 0%,
+    rgba(45, 34, 52, 0.30) 100%
   );
   box-shadow:
-    0 10px 24px rgba(5, 2, 8, 0.24),
-    inset 0 1px 1px rgba(244, 215, 225, 0.08);
+    0 10px 24px rgba(10, 5, 16, 0.20),
+    inset 0 1px 1px rgba(248, 222, 232, 0.10);
 }
 
 /* Compact Horizontally Aligned 3D Metallic Keyboard + Trackpad Deck */
@@ -201,14 +201,14 @@
 [data-theme="dark"] .aavya-laptop-deck {
   background: linear-gradient(
     180deg,
-    rgba(93, 78, 99, 0.80) 0%,
-    rgba(59, 47, 65, 0.70) 52%,
-    rgba(35, 26, 39, 0.66) 100%
+    rgba(112, 94, 120, 0.84) 0%,
+    rgba(77, 63, 86, 0.74) 52%,
+    rgba(50, 39, 57, 0.70) 100%
   );
-  border-color: rgba(244, 215, 225, 0.18);
+  border-color: rgba(248, 222, 232, 0.22);
   box-shadow:
-    0 20px 42px rgba(4, 2, 7, 0.58),
-    inset 0 1px 1.5px rgba(244, 215, 225, 0.22);
+    0 20px 42px rgba(10, 5, 16, 0.46),
+    inset 0 1px 1.5px rgba(248, 222, 232, 0.24);
 }
 
 .aavya-keyboard-well {
@@ -225,7 +225,7 @@
 }
 
 [data-theme="dark"] .aavya-keyboard-well {
-  background: rgba(14, 9, 17, 0.76);
+  background: rgba(26, 18, 32, 0.72);
 }
 
 .aavya-key-row {

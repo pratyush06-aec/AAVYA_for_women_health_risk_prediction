@@ -49,14 +49,14 @@
    ========================================== */
 
 [data-theme="dark"] .aavya-footer {
-  --footer-bg: #17111C;
-  --footer-surface: #302331;
-  --footer-text: #F4E7EA;
-  --footer-muted: #A994A8;
-  --footer-accent: #E6A9B8;
-  --footer-art: rgba(230, 169, 184, 0.28);
-  --footer-wordmark: rgba(230, 169, 184, 0.09);
-  --footer-border: rgba(230, 169, 184, 0.14);
+  --footer-bg: #261D2C;
+  --footer-surface: #3E2F47;
+  --footer-text: #FAF0F3;
+  --footer-muted: #CBB6C8;
+  --footer-accent: #EBB3C2;
+  --footer-art: rgba(235, 179, 194, 0.34);
+  --footer-wordmark: rgba(235, 179, 194, 0.12);
+  --footer-border: rgba(248, 222, 232, 0.20);
 }
 
 /* ==========================================
@@ -144,35 +144,35 @@
 }
 
 [data-theme="dark"] .aavya-newsletter-form input {
-  background: #1C1320;
-  border-color: rgba(244, 215, 225, 0.16);
-  color: #F4E7EA;
+  background: #281E2F;
+  border-color: rgba(248, 222, 232, 0.20);
+  color: #FAF0F3;
   box-shadow:
-    inset 3px 3px 8px rgba(5, 2, 8, 0.65),
-    inset -2px -2px 6px rgba(135, 90, 120, 0.14),
-    0 1px 1px rgba(244, 215, 225, 0.04);
+    inset 3px 3px 8px rgba(10, 5, 16, 0.48),
+    inset -2px -2px 6px rgba(155, 110, 140, 0.14),
+    0 1px 1px rgba(248, 222, 232, 0.06);
 }
 
 [data-theme="dark"] .aavya-newsletter-form input:focus {
-  border-color: #D58DA4;
+  border-color: #E49FB5;
   box-shadow:
-    inset 3px 3px 8px rgba(5, 2, 8, 0.75),
-    inset -2px -2px 6px rgba(135, 90, 120, 0.18),
-    0 0 0 2px rgba(213, 141, 164, 0.22);
+    inset 3px 3px 8px rgba(10, 5, 16, 0.55),
+    inset -2px -2px 6px rgba(155, 110, 140, 0.20),
+    0 0 0 2px rgba(228, 159, 181, 0.24);
 }
 
 [data-theme="dark"] .aavya-newsletter-form button {
   background: linear-gradient(
     145deg,
-    #D9889F 0%,
-    #B25772 100%
+    #DF92A8 0%,
+    #BD637D 100%
   );
-  color: #FFF8F4;
-  border: 1px solid rgba(255, 230, 238, 0.45);
+  color: #FFF9F6;
+  border: 1px solid rgba(255, 234, 240, 0.48);
   box-shadow:
-    0 8px 20px rgba(5, 2, 8, 0.60),
-    0 3px 8px rgba(178, 87, 114, 0.30),
-    -4px -4px 14px rgba(160, 105, 138, 0.20),
+    0 8px 20px rgba(10, 5, 16, 0.45),
+    0 3px 8px rgba(189, 99, 125, 0.30),
+    -4px -4px 14px rgba(180, 128, 162, 0.20),
     inset 0 1.5px 2px rgba(255, 255, 255, 0.55),
     inset 0 -2px 4px rgba(90, 25, 45, 0.35);
 }

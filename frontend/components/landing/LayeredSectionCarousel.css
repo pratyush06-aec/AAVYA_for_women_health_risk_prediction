@@ -70,23 +70,23 @@
 }
 
 [data-theme="dark"] .aavya-carousel-slide--layered {
-  border-color: rgba(244, 215, 225, 0.22);
+  border-color: rgba(248, 222, 232, 0.22);
   background: linear-gradient(
     180deg,
-    rgba(38, 27, 42, 0.96) 0%,
-    rgba(24, 17, 29, 0.95) 100%
+    rgba(54, 41, 63, 0.96) 0%,
+    rgba(40, 30, 47, 0.95) 100%
   );
   box-shadow:
-    0 -28px 68px rgba(4, 2, 7, 0.72),
-    0 20px 46px rgba(4, 2, 7, 0.55),
-    inset 0 1.5px 2px rgba(244, 215, 225, 0.20);
+    0 -24px 60px rgba(10, 5, 16, 0.50),
+    0 18px 42px rgba(10, 5, 16, 0.38),
+    inset 0 1.5px 2px rgba(248, 222, 232, 0.22);
 }
 
 [data-theme="dark"] .aavya-carousel-slide--layered-alt {
   background: linear-gradient(
     180deg,
-    rgba(46, 32, 50, 0.96) 0%,
-    rgba(29, 20, 34, 0.95) 100%
+    rgba(62, 47, 72, 0.96) 0%,
+    rgba(45, 34, 53, 0.95) 100%
   );
 }
 
@@ -122,7 +122,7 @@
 }
 
 [data-theme="dark"] .aavya-deck-handle {
-  background: rgba(244, 215, 225, 0.24);
+  background: rgba(248, 222, 232, 0.30);
 }
 
 @media (max-width: 640px) {

@@ -15,7 +15,7 @@ export function Badge({
   const variantStyles = {
     sage: "bg-[var(--surface-secondary)] text-[var(--deep-rose)] border-[rgba(189,115,125,0.2)] shadow-sm",
     coral: "bg-[var(--surface-highlight)] text-[var(--deep-rose)] border-[rgba(189,115,125,0.25)] shadow-sm",
-    gold: "bg-[var(--warm-cream)] text-[var(--dark-text)] border-[rgba(189,115,125,0.2)] shadow-sm",
+    gold: "bg-[var(--warm-cream)] text-[#352326] border-[rgba(189,115,125,0.2)] shadow-sm",
     neutral: "bg-[var(--surface-secondary)] text-[var(--text-secondary)] border-[var(--border)] shadow-sm",
   };
 
