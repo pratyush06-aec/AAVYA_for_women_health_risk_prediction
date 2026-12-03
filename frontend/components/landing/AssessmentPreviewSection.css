@@ -1,182 +1,174 @@
 .aavya-cascade-stage {
   position: relative;
   width: 100%;
-  max-width: 960px;
+  max-width: 980px;
   margin: 0 auto;
-  padding: 32px 2% 116px 13%;
-  perspective: 1800px;
+  padding: 24px 2% 114px 14%;
 }
 
-/* Sequential translucent glassmorphism back-layers (subtle nod to reference cascade) */
-.aavya-glass-plane {
-  border-radius: 18px;
-  border: 1px solid rgba(189, 115, 125, 0.24);
+.aavya-screens-stack {
+  position: relative;
+  width: 100%;
+}
+
+/* Sequential translucent glassmorphism screen slots */
+.aavya-screen-slot {
+  border-radius: 20px;
+  border: 1px solid rgba(189, 115, 125, 0.26);
   background: linear-gradient(
-    145deg,
-    rgba(255, 240, 234, 0.36) 0%,
-    rgba(245, 206, 195, 0.14) 100%
+    155deg,
+    rgba(255, 244, 240, 0.34) 0%,
+    rgba(248, 216, 206, 0.22) 100%
   );
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   box-shadow:
-    0 16px 36px rgba(130, 72, 80, 0.10),
-    inset 0 1px 1px rgba(255, 255, 255, 0.55);
+    0 22px 48px rgba(130, 72, 80, 0.14),
+    inset 0 1px 1px rgba(255, 255, 255, 0.65);
   overflow: hidden;
+  transition:
+    transform 340ms cubic-bezier(0.23, 1, 0.32, 1),
+    opacity 280ms cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 280ms cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform, opacity;
 }
 
-[data-theme="dark"] .aavya-glass-plane {
-  border-color: rgba(244, 215, 225, 0.16);
+[data-theme="dark"] .aavya-screen-slot {
+  border-color: rgba(244, 215, 225, 0.18);
   background: linear-gradient(
-    145deg,
-    rgba(63, 45, 64, 0.30) 0%,
-    rgba(30, 21, 34, 0.16) 100%
+    155deg,
+    rgba(42, 30, 46, 0.36) 0%,
+    rgba(27, 19, 31, 0.24) 100%
   );
   box-shadow:
-    0 18px 40px rgba(4, 2, 7, 0.38),
-    inset 0 1px 1px rgba(244, 215, 225, 0.14);
+    0 24px 54px rgba(4, 2, 7, 0.44),
+    inset 0 1px 1px rgba(244, 215, 225, 0.16);
 }
 
-/* Layer 1: Soft Metallic Laptop Lid Edge (Back-Left) */
-.aavya-laptop-lid {
-  position: absolute;
-  left: 0;
-  bottom: 84px;
-  width: 48%;
-  height: 60%;
-  z-index: 1;
-  border-radius: 18px 18px 6px 6px;
-  padding: 2.5px;
-  background: linear-gradient(
-    145deg,
-    rgba(231, 234, 239, 0.72) 0%,
-    rgba(188, 195, 206, 0.48) 50%,
-    rgba(140, 149, 163, 0.34) 100%
-  );
-  transform: perspective(1600px) rotateY(10deg);
-  transform-origin: left bottom;
-  box-shadow: -6px 14px 32px rgba(110, 62, 70, 0.14);
-  pointer-events: none;
-}
-
-[data-theme="dark"] .aavya-laptop-lid {
-  background: linear-gradient(
-    145deg,
-    rgba(104, 89, 109, 0.65) 0%,
-    rgba(61, 49, 66, 0.45) 50%,
-    rgba(36, 27, 40, 0.32) 100%
-  );
-  box-shadow:
-    -8px 18px 36px rgba(4, 2, 7, 0.45),
-    inset 0 1px 1px rgba(244, 215, 225, 0.2);
-}
-
-.aavya-laptop-lid-inner {
-  width: 100%;
-  height: 100%;
-  border-radius: 15.5px 15.5px 4px 4px;
-  background: rgba(35, 24, 29, 0.58);
-  padding: 6px;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-[data-theme="dark"] .aavya-laptop-lid-inner {
-  background: rgba(20, 14, 22, 0.56);
-}
-
-.aavya-laptop-base-screen {
-  width: 100%;
-  height: 100%;
-  border-radius: 10px;
-  background: rgba(245, 206, 195, 0.34);
-  border: 1px solid var(--border);
-  padding: 12px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-[data-theme="dark"] .aavya-laptop-base-screen {
-  background: linear-gradient(
-    160deg,
-    rgba(33, 23, 37, 0.45) 0%,
-    rgba(43, 30, 48, 0.30) 100%
-  );
-}
-
-/* Layer 2: Single Gentle Sequential Floating Glass Screen */
-.aavya-floating-layer-2 {
-  position: absolute;
-  left: 6.5%;
-  top: 18px;
-  width: 56%;
-  height: 64%;
-  z-index: 2;
-  transform: perspective(1600px) rotateY(7deg);
-  transform-origin: left center;
-  pointer-events: none;
-}
-
-/* Frontmost Elevated Translucent Screen (Interactive Assessment) */
-.aavya-front-elevated-screen {
+.aavya-screen-slot--front {
   position: relative;
   z-index: 10;
-  border-radius: 20px;
-  border: 1px solid rgba(189, 115, 125, 0.32);
-  background: linear-gradient(
-    155deg,
-    rgba(255, 244, 240, 0.58) 0%,
-    rgba(248, 216, 206, 0.44) 100%
-  );
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow:
-    0 24px 54px rgba(130, 72, 80, 0.16),
-    inset 0 1px 1px rgba(255, 255, 255, 0.72);
-  overflow: hidden;
-  transition: box-shadow 280ms cubic-bezier(0.23, 1, 0.32, 1);
+  transform: translate3d(0, 0, 0) scale(1);
+  opacity: 1;
 }
 
-[data-theme="dark"] .aavya-front-elevated-screen {
-  border-color: rgba(244, 215, 225, 0.20);
-  background: linear-gradient(
-    155deg,
-    rgba(42, 30, 46, 0.58) 0%,
-    rgba(27, 19, 31, 0.48) 100%
-  );
-  box-shadow:
-    0 26px 60px rgba(4, 2, 7, 0.52),
-    inset 0 1px 1px rgba(244, 215, 225, 0.18);
+.aavya-screen-slot--middle {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  transform: translate3d(-7.5%, 6px, 0) scale(0.97);
+  transform-origin: left center;
+  opacity: 0.9;
 }
 
-/* Inner translucent clay cards inside the laptop screen */
+.aavya-screen-slot--middle:hover {
+  transform: translate3d(-8.8%, 6px, 0) scale(0.975);
+  opacity: 0.98;
+}
+
+.aavya-screen-slot--back {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  transform: translate3d(-15%, 12px, 0) scale(0.94);
+  transform-origin: left center;
+  opacity: 0.78;
+}
+
+.aavya-screen-slot--back:hover {
+  transform: translate3d(-16.2%, 12px, 0) scale(0.945);
+  opacity: 0.92;
+}
+
+/* Exposed clickable left strip on back/middle screens */
+.aavya-left-peek-trigger {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8.5%;
+  min-width: 44px;
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 232, 223, 0.22) 0%,
+    transparent 100%
+  );
+  border-right: 1px solid rgba(189, 115, 125, 0.18);
+  cursor: pointer;
+  color: var(--foreground);
+  transition: background 200ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.aavya-left-peek-trigger:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(233, 145, 150, 0.24) 0%,
+    rgba(255, 232, 223, 0.06) 100%
+  );
+}
+
+[data-theme="dark"] .aavya-left-peek-trigger {
+  background: linear-gradient(
+    90deg,
+    rgba(213, 141, 164, 0.12) 0%,
+    transparent 100%
+  );
+  border-right-color: rgba(244, 215, 225, 0.14);
+}
+
+[data-theme="dark"] .aavya-left-peek-trigger:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(213, 141, 164, 0.24) 0%,
+    rgba(63, 45, 64, 0.08) 100%
+  );
+}
+
+.aavya-left-peek-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.88;
+}
+
+/* Inner translucent clay-glass panels inside screens */
 .aavya-screen-panel {
   border-radius: 16px;
-  border: 1px solid rgba(189, 115, 125, 0.22);
-  background: rgba(255, 242, 237, 0.52);
+  border: 1px solid rgba(189, 115, 125, 0.20);
+  background: rgba(255, 242, 237, 0.32);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 8px 24px rgba(164, 91, 102, 0.08);
+  box-shadow: 0 8px 20px rgba(164, 91, 102, 0.06);
 }
 
 [data-theme="dark"] .aavya-screen-panel {
-  border-color: rgba(244, 215, 225, 0.14);
+  border-color: rgba(244, 215, 225, 0.13);
   background: linear-gradient(
     145deg,
-    rgba(41, 30, 44, 0.58) 0%,
-    rgba(31, 22, 35, 0.46) 100%
+    rgba(41, 30, 44, 0.34) 0%,
+    rgba(31, 22, 35, 0.24) 100%
   );
   box-shadow:
-    0 10px 26px rgba(5, 2, 8, 0.32),
-    inset 0 1px 1px rgba(244, 215, 225, 0.10);
+    0 10px 24px rgba(5, 2, 8, 0.24),
+    inset 0 1px 1px rgba(244, 215, 225, 0.08);
 }
 
 /* Compact Horizontally Aligned 3D Metallic Keyboard + Trackpad Deck */
 .aavya-laptop-deck-wrap {
   position: absolute;
-  left: 11%;
+  left: 11.5%;
   bottom: 14px;
-  width: 89%;
+  width: 88.5%;
   height: 68px;
   z-index: 12;
   perspective: 900px;
@@ -189,9 +181,9 @@
   border-radius: 4px 4px 18px 18px;
   background: linear-gradient(
     180deg,
-    rgba(214, 219, 227, 0.88) 0%,
-    rgba(183, 191, 203, 0.76) 52%,
-    rgba(140, 149, 163, 0.68) 100%
+    rgba(214, 219, 227, 0.86) 0%,
+    rgba(183, 191, 203, 0.74) 52%,
+    rgba(140, 149, 163, 0.66) 100%
   );
   border: 1px solid rgba(255, 255, 255, 0.55);
   box-shadow:
@@ -209,9 +201,9 @@
 [data-theme="dark"] .aavya-laptop-deck {
   background: linear-gradient(
     180deg,
-    rgba(93, 78, 99, 0.82) 0%,
-    rgba(59, 47, 65, 0.72) 52%,
-    rgba(35, 26, 39, 0.68) 100%
+    rgba(93, 78, 99, 0.80) 0%,
+    rgba(59, 47, 65, 0.70) 52%,
+    rgba(35, 26, 39, 0.66) 100%
   );
   border-color: rgba(244, 215, 225, 0.18);
   box-shadow:
@@ -223,7 +215,7 @@
   width: 82%;
   height: 32px;
   border-radius: 5px;
-  background: rgba(34, 22, 28, 0.68);
+  background: rgba(34, 22, 28, 0.70);
   border: 1px solid rgba(255, 255, 255, 0.12);
   padding: 4px 6px;
   display: grid;
@@ -233,7 +225,7 @@
 }
 
 [data-theme="dark"] .aavya-keyboard-well {
-  background: rgba(14, 9, 17, 0.74);
+  background: rgba(14, 9, 17, 0.76);
 }
 
 .aavya-key-row {
@@ -244,11 +236,27 @@
 
 .aavya-key {
   border-radius: 2px;
-  background: rgba(255, 245, 240, 0.16);
+  background: rgba(255, 245, 240, 0.18);
+  transition:
+    transform 120ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 140ms cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 140ms cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
 }
 
 [data-theme="dark"] .aavya-key {
-  background: rgba(244, 215, 225, 0.12);
+  background: rgba(244, 215, 225, 0.13);
+}
+
+.aavya-key--active {
+  transform: translateY(1.5px) scale(0.92);
+  background: var(--primary) !important;
+  box-shadow: 0 0 10px rgba(233, 145, 150, 0.85);
+}
+
+[data-theme="dark"] .aavya-key--active {
+  background: #e99196 !important;
+  box-shadow: 0 0 12px rgba(233, 145, 150, 0.9);
 }
 
 .aavya-trackpad {
@@ -289,31 +297,21 @@
   );
 }
 
+/* Tablet & Mobile: Keep all 3 screens switchable cleanly without clipping */
 @media (max-width: 1023px) {
   .aavya-cascade-stage {
-    padding: 24px 0 88px;
+    padding: 8px 0 88px;
   }
 
-  .aavya-laptop-lid {
-    left: 2%;
-    bottom: auto;
-    top: 8px;
-    width: 78%;
-    height: 180px;
-    transform: perspective(1400px) rotateY(6deg);
+  .aavya-screen-slot--middle,
+  .aavya-screen-slot--back {
+    opacity: 0;
+    pointer-events: none;
+    transform: translate3d(-12px, 0, 0) scale(0.98);
   }
 
-  .aavya-floating-layer-2 {
-    left: 7%;
-    top: 16px;
-    width: 82%;
-    height: 170px;
-    transform: perspective(1400px) rotateY(4deg);
-  }
-
-  .aavya-front-elevated-screen {
-    transform: none;
-    margin-top: 20px;
+  .aavya-left-peek-trigger {
+    display: none;
   }
 
   .aavya-laptop-deck-wrap {
@@ -346,16 +344,7 @@
 
 @media (max-width: 640px) {
   .aavya-cascade-stage {
-    padding: 12px 0 64px;
-  }
-
-  .aavya-laptop-lid,
-  .aavya-floating-layer-2 {
-    display: none;
-  }
-
-  .aavya-front-elevated-screen {
-    margin-top: 0;
+    padding: 4px 0 64px;
   }
 
   .aavya-laptop-deck-wrap {
@@ -367,8 +356,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .aavya-front-elevated-screen {
-    transform: none !important;
+  .aavya-screen-slot,
+  .aavya-key {
     transition: none !important;
   }
 }
