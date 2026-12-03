@@ -8,6 +8,7 @@ import { DoctorNetworkSection } from "@/components/landing/DoctorNetworkSection"
 import { PrivacySecuritySection } from "@/components/landing/PrivacySecuritySection";
 import { FaqSection } from "@/components/landing/FaqSection";
 import { AavyaFooter } from "@/components/landing/AavyaFooter";
+import { LayeredSectionCarousel } from "@/components/landing/LayeredSectionCarousel";
 
 export default function HomePage() {
   return (
@@ -15,29 +16,19 @@ export default function HomePage() {
       {/* 1. Sticky Glassmorphic Navbar */}
       <Navbar />
 
-      {/* 2. Hero Section with PCOS Clinical Intelligence (About Foundation) */}
-      <HeroSection />
-
-      {/* 3. 4-Quadrant Biomarker & Hereditary Architecture (Added Under About Section) */}
-      <BiomarkerQuadrantSection />
-
-      {/* 4. How AAVYA Works (3-Step Clay Cards) */}
-      <HowItWorksSection />
-
-      {/* 5. Live API Connected Assessment Screener */}
-      <AssessmentPreviewSection />
-
-      {/* 6. Doctor Discovery & Connectivity */}
-      <DoctorNetworkSection />
-
-      {/* 7. Privacy & Security */}
-      <PrivacySecuritySection />
-
-      {/* 8. Interactive FAQ Accordion (Opens on Hover) */}
-      <FaqSection />
-
-      {/* 9. AAVYA Signature Footer with Hand Artwork & Newsletter */}
-      <AavyaFooter />
+      {/* Layered Scroll Carousel Deck */}
+      <LayeredSectionCarousel
+        slides={[
+          { id: "hero", label: "Overview", children: <HeroSection /> },
+          { id: "quadrants", label: "4-Quadrant Model", children: <BiomarkerQuadrantSection /> },
+          { id: "how-it-works", label: "How AAVYA Works", children: <HowItWorksSection /> },
+          { id: "assessment-preview", label: "Inference Engine", children: <AssessmentPreviewSection /> },
+          { id: "physicians", label: "Specialists", children: <DoctorNetworkSection /> },
+          { id: "privacy", label: "Privacy & Security", children: <PrivacySecuritySection /> },
+          { id: "faq", label: "FAQ", children: <FaqSection /> },
+          { id: "footer", label: "Stay Connected", children: <AavyaFooter /> },
+        ]}
+      />
     </main>
   );
 }
