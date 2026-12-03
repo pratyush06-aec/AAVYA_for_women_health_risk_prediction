@@ -3,7 +3,7 @@
   width: 100%;
   max-width: 960px;
   margin: 0 auto;
-  padding: 32px 2% 82px 13%;
+  padding: 32px 2% 116px 13%;
   perspective: 1800px;
 }
 
@@ -121,7 +121,7 @@
 .aavya-front-elevated-screen {
   position: relative;
   z-index: 10;
-  border-radius: 20px 20px 8px 8px;
+  border-radius: 20px;
   border: 1px solid rgba(189, 115, 125, 0.32);
   background: linear-gradient(
     155deg,
@@ -291,7 +291,7 @@
 
 @media (max-width: 1023px) {
   .aavya-cascade-stage {
-    padding: 24px 0 60px;
+    padding: 24px 0 88px;
   }
 
   .aavya-laptop-lid {
@@ -346,7 +346,7 @@
 
 @media (max-width: 640px) {
   .aavya-cascade-stage {
-    padding: 12px 0 40px;
+    padding: 12px 0 64px;
   }
 
   .aavya-laptop-lid,
