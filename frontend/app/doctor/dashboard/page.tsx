@@ -68,7 +68,7 @@ interface PatientAssessmentData {
 export default function DoctorDashboardPage() {
   const router = useRouter();
   const { user, isLoaded } = useUser();
-  const { switchLabel, icon: themeIcon, rotateTheme } = useThemeInfo();
+  const { switchLabel, icon: themeIcon, rotateTheme, clerkAppearance } = useThemeInfo();
 
   const [account, setAccount] = useState<UserAccount | null>(null);
   const [appointments, setAppointments] = useState<DoctorAppointment[]>([]);
@@ -338,13 +338,7 @@ export default function DoctorDashboardPage() {
               <ShieldCheck className="size-3 text-[var(--leaf)]" />
               <span>Medical License Verified</span>
             </Badge>
-            <UserButton
-              appearance={{
-                elements: {
-                  avatarBox: "size-8 ring-2 ring-[var(--primary)]/30 hover:ring-[var(--primary)]/60 transition-all shadow-md",
-                },
-              }}
-            >
+            <UserButton appearance={clerkAppearance}>
               <UserButton.MenuItems>
                 <UserButton.Action
                   label={switchLabel}

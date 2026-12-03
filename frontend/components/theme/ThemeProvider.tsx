@@ -115,6 +115,45 @@ export function useTheme() {
   return useContext(ThemeContext);
 }
 
+export function getClerkAppearance(resolvedTheme: "light" | "dark", includeAvatarBox = true) {
+  const isDark = resolvedTheme === "dark";
+  return {
+    variables: isDark
+      ? {
+          colorPrimary: "#D58DA4",
+          colorPrimaryForeground: "#FFF8F4",
+          colorBackground: "#251A28",
+          colorForeground: "#F4E7EA",
+          colorMutedForeground: "#C5ACBA",
+          colorNeutral: "#F4E7EA",
+          colorMuted: "#2E2130",
+          colorInput: "#1C1320",
+          colorInputForeground: "#F4E7EA",
+          colorBorder: "rgba(244, 215, 225, 0.16)",
+          borderRadius: "20px",
+        }
+      : {
+          colorPrimary: "#BD737D",
+          colorPrimaryForeground: "#FFF8F4",
+          colorBackground: "#F8D8CE",
+          colorForeground: "#352326",
+          colorMutedForeground: "#79585A",
+          colorNeutral: "#352326",
+          colorMuted: "#F3CBC1",
+          colorInput: "#FFF8F4",
+          colorInputForeground: "#352326",
+          colorBorder: "rgba(189, 115, 125, 0.22)",
+          borderRadius: "20px",
+        },
+    elements: includeAvatarBox
+      ? {
+          avatarBox:
+            "size-8 ring-2 ring-[var(--primary)]/30 hover:ring-[var(--primary)]/60 transition-all shadow-md",
+        }
+      : undefined,
+  };
+}
+
 export function useThemeInfo() {
   const { theme, rotateTheme, resolvedTheme, isSignedIn } = useTheme();
 
@@ -141,5 +180,12 @@ export function useThemeInfo() {
     }
   };
 
-  return { ...getDetails(), rotateTheme, theme, resolvedTheme, isSignedIn };
+  return {
+    ...getDetails(),
+    rotateTheme,
+    theme,
+    resolvedTheme,
+    isSignedIn,
+    clerkAppearance: getClerkAppearance(resolvedTheme),
+  };
 }

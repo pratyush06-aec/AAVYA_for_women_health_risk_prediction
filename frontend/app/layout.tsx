@@ -23,7 +23,13 @@ export default function RootLayout({
       appearance={{
         variables: {
           colorPrimary: "#BD737D",
+          colorPrimaryForeground: "#FFF8F4",
           colorBackground: "#F8D8CE",
+          colorForeground: "#352326",
+          colorMutedForeground: "#79585A",
+          colorNeutral: "#352326",
+          colorInput: "#FFF8F4",
+          colorInputForeground: "#352326",
           borderRadius: "20px",
         },
       }}

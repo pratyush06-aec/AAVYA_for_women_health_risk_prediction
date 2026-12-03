@@ -76,7 +76,7 @@ interface PatientAppointment {
 export default function PatientDashboardPage() {
   const router = useRouter();
   const { user, isLoaded } = useUser();
-  const { switchLabel, icon: themeIcon, rotateTheme } = useThemeInfo();
+  const { switchLabel, icon: themeIcon, rotateTheme, clerkAppearance } = useThemeInfo();
 
   const [account, setAccount] = useState<UserAccount | null>(null);
   const [doctors, setDoctors] = useState<DoctorDirectoryItem[]>([]);
@@ -236,13 +236,7 @@ export default function PatientDashboardPage() {
           </Link>
 
           <div className="flex items-center">
-            <UserButton
-              appearance={{
-                elements: {
-                  avatarBox: "size-8 ring-2 ring-[var(--primary)]/30 hover:ring-[var(--primary)]/60 transition-all shadow-md",
-                },
-              }}
-            >
+            <UserButton appearance={clerkAppearance}>
               <UserButton.MenuItems>
                 <UserButton.Action
                   label={switchLabel}

@@ -15,7 +15,7 @@ const DESIGNATED_DOCTOR_EMAILS = [
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { user, isSignedIn } = useUser();
-  const { switchLabel, icon: themeIcon, rotateTheme } = useThemeInfo();
+  const { switchLabel, icon: themeIcon, rotateTheme, clerkAppearance } = useThemeInfo();
 
   const userEmail = user?.primaryEmailAddress?.emailAddress?.toLowerCase() || "";
   const role = (user?.publicMetadata?.role as string)?.toUpperCase();
@@ -59,13 +59,7 @@ export function Navbar() {
         <div className="hidden sm:flex items-center justify-end gap-3 shrink-0">
           {isSignedIn ? (
             <div className="flex items-center">
-              <UserButton
-                appearance={{
-                  elements: {
-                    avatarBox: "size-8 ring-2 ring-[var(--primary)]/30 hover:ring-[var(--primary)]/60 transition-all shadow-md",
-                  },
-                }}
-              >
+              <UserButton appearance={clerkAppearance}>
                 <UserButton.MenuItems>
                   <UserButton.Action
                     label={switchLabel}
@@ -192,7 +186,7 @@ export function Navbar() {
                 )}
                 <div className="flex items-center justify-between pt-2 px-1 border-t border-[var(--border)]">
                   <span className="text-xs text-[var(--muted-foreground)]">Account Settings</span>
-                  <UserButton />
+                  <UserButton appearance={clerkAppearance} />
                 </div>
               </div>
             ) : (

@@ -8,10 +8,12 @@ import { ClayCard } from "@/components/ui/ClayCard";
 import { ClayButton } from "@/components/ui/ClayButton";
 import { Badge } from "@/components/ui/Badge";
 import { syncUserWithNeonDB, submitPatientOnboarding } from "@/lib/auth";
+import { useThemeInfo } from "@/components/theme/ThemeProvider";
 
 export default function OnboardingPage() {
   const router = useRouter();
   const { user, isLoaded } = useUser();
+  const { clerkAppearance } = useThemeInfo();
 
   const [loading, setLoading] = useState(false);
   const [syncing, setSyncing] = useState(true);
@@ -106,7 +108,7 @@ export default function OnboardingPage() {
               </span>
             </div>
           </div>
-          <UserButton />
+          <UserButton appearance={clerkAppearance} />
         </div>
 
         <ClayCard className="p-6 sm:p-8">

@@ -925,10 +925,56 @@ textarea:focus {
   background: linear-gradient(145deg, #2E2131, #211824) !important;
   border: 1px solid rgba(244, 215, 225, 0.18) !important;
   box-shadow:
-    0 16px 36px rgba(5, 2, 8, 0.70),
+    0 16px 36px rgba(5, 2, 8, 0.72),
     inset 1px 1px 2px rgba(244, 215, 225, 0.22),
     inset -2px -2px 6px rgba(10, 5, 14, 0.50) !important;
   color: #F4E7EA !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverMain,
+[data-theme="dark"] .cl-userButtonPopoverActions,
+[data-theme="dark"] .cl-userPreview {
+  background: transparent !important;
+  color: #F4E7EA !important;
+}
+
+[data-theme="dark"] .cl-userPreviewMainIdentifier {
+  color: #FFF4F7 !important;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .cl-userPreviewSecondaryIdentifier {
+  color: #C5ACBA !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverActionButton,
+[data-theme="dark"] .cl-userButtonPopoverCustomItemButton {
+  color: #F4E7EA !important;
+  border-color: rgba(244, 215, 225, 0.10) !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverActionButton:hover,
+[data-theme="dark"] .cl-userButtonPopoverCustomItemButton:hover {
+  background: rgba(213, 141, 164, 0.14) !important;
+  color: #FFF8F4 !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverActionButtonIconBox,
+[data-theme="dark"] .cl-userButtonPopoverCustomItemButtonIconBox,
+[data-theme="dark"] .cl-userButtonPopoverActionButtonIcon {
+  color: #D58DA4 !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverFooter {
+  background: rgba(20, 14, 22, 0.75) !important;
+  border-top: 1px solid rgba(244, 215, 225, 0.12) !important;
+  color: #C5ACBA !important;
+}
+
+[data-theme="dark"] .cl-userButtonPopoverFooter a,
+[data-theme="dark"] .cl-userButtonPopoverFooter span,
+[data-theme="dark"] .cl-userButtonPopoverFooter p {
+  color: #C5ACBA !important;
 }
 
 [data-theme="dark"] .cl-formButtonPrimary {
