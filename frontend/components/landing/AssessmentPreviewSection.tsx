@@ -29,7 +29,7 @@ function tokenizeCharReveal(text: string, startDelay: number, step: number): Cha
 
 const TITLE_TEXT = "Experience the Inference Engine";
 const SUBTITLE_TEXT =
-  "Test our serialized model bundle with sample clinical and lifestyle indicators. See how the engine imputes, scales, and computes probability in real time.";
+  "Test yourself with your cycle, lifestyle, and family health indicators to receive a personalized PCOS risk insight in seconds.";
 
 const TITLE_WORDS = tokenizeCharReveal(TITLE_TEXT, 0.0, 0.024);
 const SUBTITLE_WORDS = tokenizeCharReveal(SUBTITLE_TEXT, 0.72, 0.007);
