@@ -73,7 +73,7 @@ const SCREEN_META: Record<ScreenId, { shortLabel: string; url: string; badge: st
   engine: {
     shortLabel: "Inference Engine",
     url: "aavya.health/inference-engine",
-    badge: "ML Pipeline",
+    badge: "Interactive Test",
     icon: Cpu,
   },
   awareness: {
