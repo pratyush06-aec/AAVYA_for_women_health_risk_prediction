@@ -152,38 +152,84 @@ export function AssessmentPreviewSection() {
           </p>
         </div>
 
-        {/* Full-Width 3D Metallic Laptop with Layered Translucent Elevated Screens */}
-        <div className="assessment-laptop-stage">
-          {/* Translucent Elevated Screens Stacked Behind the Laptop Display */}
-          <div className="assessment-elevated-layer assessment-elevated-layer--back" aria-hidden="true" />
-          <div className="assessment-elevated-layer assessment-elevated-layer--mid" aria-hidden="true" />
-
-          {/* Metallic Laptop Screen Lid */}
-          <div className="assessment-laptop-lid">
-            <div className="assessment-laptop-bezel">
-              {/* Top Camera Dot */}
-              <div className="flex justify-center pb-2" aria-hidden="true">
-                <span className="size-1.5 rounded-full bg-white/20 ring-1 ring-white/10" />
-              </div>
-
-              {/* Active Laptop Display Screen Rendering Complete Assessment UI */}
-              <div className="assessment-laptop-screen">
-                {/* Minimal Screen Header Bar */}
-                <div className="px-4 py-2.5 border-b border-[var(--border)] bg-[var(--surface-primary)]/50 backdrop-blur-md flex items-center justify-between">
-                  <div className="flex items-center gap-1.5" aria-hidden="true">
-                    <span className="size-2.5 rounded-full bg-[var(--deep-rose)]/60" />
-                    <span className="size-2.5 rounded-full bg-[var(--gold)]/60" />
-                    <span className="size-2.5 rounded-full bg-[var(--leaf)]/60" />
+        {/* Full-Width 3D Metallic Laptop with 4-Layer Translucent Elevated Screens */}
+        <div className="aavya-cascade-stage">
+          {/* Layer 1: Built-in Laptop Display (Back-Left) */}
+          <div className="aavya-laptop-lid" aria-hidden="true">
+            <div className="aavya-laptop-lid-inner">
+              <div className="aavya-laptop-base-screen">
+                <div className="flex items-center justify-between border-b border-[var(--border)] pb-2">
+                  <span className="font-display text-xs font-bold tracking-wide text-[var(--foreground)]">
+                    AAVYA
+                  </span>
+                  <div className="flex gap-1">
+                    <span className="h-1.5 w-6 rounded-full bg-[var(--primary)]/40" />
+                    <span className="h-1.5 w-4 rounded-full bg-[var(--muted-foreground)]/30" />
                   </div>
-                  <span className="text-[11px] font-medium text-[var(--muted-foreground)]">
-                    aavya.health/inference-engine
-                  </span>
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--leaf)]">
-                    Live
-                  </span>
                 </div>
+                <div className="space-y-2.5 my-auto opacity-80">
+                  <div className="text-[11px] font-display font-semibold text-[var(--foreground)]">
+                    Endocrine Intelligence
+                  </div>
+                  <div className="h-2 w-3/4 rounded-full bg-[var(--primary)]/35" />
+                  <div className="h-2 w-1/2 rounded-full bg-[var(--muted-foreground)]/25" />
+                  <div className="grid grid-cols-2 gap-2 pt-2">
+                    <div className="h-14 rounded-lg bg-[var(--surface-secondary)]/80 border border-[var(--border)]" />
+                    <div className="h-14 rounded-lg bg-[var(--surface-highlight)]/60 border border-[var(--border)]" />
+                  </div>
+                </div>
+                <div className="h-2 w-1/3 rounded-full bg-[var(--leaf)]/45" />
+              </div>
+            </div>
+          </div>
 
-                <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          {/* Layer 2: Translucent Glassmorphic Floating Screen */}
+          <div className="aavya-glass-plane aavya-floating-layer-2 p-4" aria-hidden="true">
+            <div className="flex items-center justify-between pb-2 border-b border-[var(--border)]/70">
+              <span className="text-[11px] font-bold tracking-widest uppercase text-[var(--foreground)] opacity-85">
+                PEDIGREE
+              </span>
+              <span className="text-[10px] text-[var(--muted-foreground)]">3-Generation Line</span>
+            </div>
+            <div className="mt-4 space-y-2.5 opacity-70">
+              <div className="h-2.5 w-2/5 rounded-full bg-[var(--primary)]/40" />
+              <div className="h-2 w-3/5 rounded-full bg-[var(--foreground)]/20" />
+              <div className="h-24 rounded-xl bg-[var(--surface-secondary)]/45 border border-[var(--border)]/60 mt-3" />
+            </div>
+          </div>
+
+          {/* Layer 3: Translucent Glassmorphic Floating Screen */}
+          <div className="aavya-glass-plane aavya-floating-layer-3 p-4" aria-hidden="true">
+            <div className="flex items-center justify-between pb-2 border-b border-[var(--border)]/70">
+              <span className="text-[11px] font-bold tracking-widest uppercase text-[var(--foreground)] opacity-90">
+                BIOMARKERS
+              </span>
+              <span className="text-[10px] text-[var(--leaf)] font-semibold">Calibrated ML</span>
+            </div>
+            <div className="mt-4 space-y-2.5 opacity-75">
+              <div className="h-2.5 w-1/3 rounded-full bg-[var(--leaf)]/45" />
+              <div className="h-2 w-1/2 rounded-full bg-[var(--foreground)]/20" />
+            </div>
+          </div>
+
+          {/* Layer 4: Frontmost Elevated Glassmorphic Interactive Screen */}
+          <div className="aavya-front-elevated-screen">
+            {/* Minimal Screen Header Bar */}
+            <div className="px-4 py-2.5 border-b border-[var(--border)] bg-[var(--surface-primary)]/55 backdrop-blur-md flex items-center justify-between">
+              <div className="flex items-center gap-1.5" aria-hidden="true">
+                <span className="size-2.5 rounded-full bg-[var(--deep-rose)]/65" />
+                <span className="size-2.5 rounded-full bg-[var(--gold)]/65" />
+                <span className="size-2.5 rounded-full bg-[var(--leaf)]/65" />
+              </div>
+              <span className="text-[11px] font-medium text-[var(--muted-foreground)]">
+                aavya.health/inference-engine
+              </span>
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--leaf)]">
+                Live
+              </span>
+            </div>
+
+            <div className="p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
                   {/* Interactive Form Card */}
                   <div className="lg:col-span-7">
                     <ClayCard className="p-5 sm:p-6 h-full">
@@ -451,17 +497,26 @@ export function AssessmentPreviewSection() {
                     </ClayCard>
                   </div>
                 </div>
+          </div>
+
+          {/* 3D Angled Metallic Keyboard + Trackpad Deck */}
+          <div className="aavya-laptop-deck-wrap" aria-hidden="true">
+            <div className="aavya-laptop-deck">
+              <div className="aavya-keyboard-well">
+                {[0, 1, 2, 3].map((row) => (
+                  <div key={row} className="aavya-key-row">
+                    {Array.from({ length: 12 }).map((_, col) => (
+                      <span key={col} className="aavya-key" />
+                    ))}
+                  </div>
+                ))}
               </div>
+              <div className="aavya-trackpad" />
             </div>
           </div>
 
-          {/* Metallic Laptop Hinge & Base Deck */}
-          <div className="assessment-laptop-base" aria-hidden="true">
-            <div className="assessment-laptop-notch" />
-          </div>
-
-          {/* Reflective Surface Shadow */}
-          <div className="assessment-laptop-reflection" aria-hidden="true" />
+          {/* Glossy Surface Reflection */}
+          <div className="aavya-laptop-reflection" aria-hidden="true" />
         </div>
       </div>
     </section>
